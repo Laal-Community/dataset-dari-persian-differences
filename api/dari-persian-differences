@@ -1,0 +1,597 @@
+{
+  "version": "0.1.0",
+  "updatedAt": "2026-12-11",
+  "sourceNote": "Small seed dataset (v0.1) of lexical, semantic, pronunciation and colloquial differences between Afghan Dari and Iranian Persian. Entries come from the sources listed in \"sources\"; only word pairs and pronunciations were taken, notes are original. Romanizations follow the source and are not a standard. Needs native-speaker review; one entry is marked needs-review.",
+  "count": 25,
+  "sources": [
+    {
+      "id": "dd",
+      "title": "Afghan vs Iranian Persian: Major Similarities and Differences",
+      "author": "Dana Hooshmand",
+      "publisher": "Discover Discomfort",
+      "year": 2019,
+      "updated": "2023-09-16",
+      "url": "https://discoverdiscomfort.com/farsi-vs-dari-similarities-differences/",
+      "use": "data"
+    },
+    {
+      "id": "wiki-dari",
+      "title": "Dari (Wikipedia)",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikipedia",
+      "year": null,
+      "updated": null,
+      "url": "https://en.wikipedia.org/wiki/Dari",
+      "use": "data",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "talkpal",
+      "title": "What are the differences in vocabulary between Iranian Farsi and Afghan Dari?",
+      "author": null,
+      "publisher": "Talkpal",
+      "year": null,
+      "updated": null,
+      "url": "https://talkpal.ai/culture/what-are-the-differences-in-vocabulary-between-iranian-farsi-and-afghan-dari/",
+      "use": "data (one entry, needs-review)"
+    },
+    {
+      "id": "iranica-kaboli",
+      "title": "Kābolī (Kaboli colloquial Persian)",
+      "author": null,
+      "publisher": "Encyclopaedia Iranica",
+      "year": null,
+      "updated": null,
+      "url": "https://iranicaonline.org/articles/kaboli-colloquial-persian",
+      "use": "reference only"
+    },
+    {
+      "id": "newid-thurmair-review",
+      "title": "Review of the Farsi–Dari comparative dictionary by Mehr Ali Newid and Gregor Thurmair",
+      "author": null,
+      "publisher": "Abstracta Iranica",
+      "year": null,
+      "updated": null,
+      "url": "https://journals.openedition.org/abstractairanica/57034",
+      "use": "reference only"
+    },
+    {
+      "id": "parsadanian-review",
+      "title": "Parsadanian's Persian-Dari, Dari-Persian Dictionary, A Statistical Review",
+      "author": "Haniyeh Yaseri",
+      "publisher": "Journal of Advanced Pharmacy Education & Research",
+      "year": 2022,
+      "updated": null,
+      "url": "https://japer.in/storage/files/article/1564bc1e-6e4d-46ff-9f55-0c8f374633ec-c2FXuRxUsSczE4G3/821-japer-s.pdf",
+      "use": "reference only"
+    }
+  ],
+  "entries": [
+    {
+      "id": "dpd-001",
+      "kind": "lexical",
+      "meaning": {
+        "fa": "خوردن غذا",
+        "en": "to eat a meal"
+      },
+      "dari": {
+        "text": "نان خوردن",
+        "roman": "naan khordan"
+      },
+      "iran": {
+        "text": "غذا خوردن",
+        "roman": "ghazaa khordan"
+      },
+      "note": "در دری «نان خوردن» برای صرف غذا هم به‌کار می‌رود.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-002",
+      "kind": "lexical",
+      "meaning": {
+        "fa": "صحبت کردن",
+        "en": "to speak, to chat"
+      },
+      "dari": {
+        "text": "گپ زدن",
+        "roman": "gap zadan"
+      },
+      "iran": {
+        "text": "حرف زدن",
+        "roman": "harf zadan"
+      },
+      "note": "«گپ» در دری برای صحبت کردن رایج است.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-003",
+      "kind": "lexical",
+      "meaning": {
+        "fa": "دوچرخه",
+        "en": "bicycle"
+      },
+      "dari": {
+        "text": "بایسیکل",
+        "roman": "baisikel"
+      },
+      "iran": {
+        "text": "دوچرخه",
+        "roman": "do charkheh"
+      },
+      "note": "در دری وام‌واژه‌ای از انگلیسی است.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-004",
+      "kind": "lexical",
+      "meaning": {
+        "fa": "سپاس‌گزاری",
+        "en": "thank you"
+      },
+      "dari": {
+        "text": "تشکر",
+        "roman": "tashakor"
+      },
+      "iran": {
+        "text": "مرسی",
+        "roman": "mersi"
+      },
+      "note": "در فارسی ایران «مرسی» وام‌واژه‌ای از فرانسوی است.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-005",
+      "kind": "lexical",
+      "meaning": {
+        "fa": "بیمارستان",
+        "en": "hospital"
+      },
+      "dari": {
+        "text": "شفاخانه",
+        "roman": "shafaa khaaneh"
+      },
+      "iran": {
+        "text": "بیمارستان",
+        "roman": "bimaar-estaan"
+      },
+      "note": "«شفاخانه» یعنی خانهٔ شفا و «بیمارستان» یعنی جای بیماران.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-006",
+      "kind": "lexical",
+      "meaning": {
+        "fa": "باشد، درست است",
+        "en": "OK"
+      },
+      "dari": {
+        "text": "خوب، خو",
+        "roman": "khob, kho"
+      },
+      "iran": {
+        "text": "باشه",
+        "roman": "baasheh"
+      },
+      "note": "«خو» شکل گفتاری «خوب» است.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-007",
+      "kind": "lexical",
+      "meaning": {
+        "fa": "خودرو",
+        "en": "car"
+      },
+      "dari": {
+        "text": "موتور",
+        "roman": "motor"
+      },
+      "iran": {
+        "text": "ماشین",
+        "roman": "maashin"
+      },
+      "note": "در دری گاهی «موتر» هم نوشته می‌شود؛ در فارسی ایران «موتور» به انجین گفته می‌شود.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-008",
+      "kind": "lexical",
+      "meaning": {
+        "fa": "فرودگاه",
+        "en": "airport"
+      },
+      "dari": {
+        "text": "میدان هوایی",
+        "roman": "maydaan-e havaa'i"
+      },
+      "iran": {
+        "text": "فرودگاه",
+        "roman": "furud-gaah"
+      },
+      "note": "«میدان هوایی» یعنی میدانِ هوا و «فرودگاه» یعنی جای فرود.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-009",
+      "kind": "lexical",
+      "meaning": {
+        "fa": "به‌کار بردن",
+        "en": "to use"
+      },
+      "dari": {
+        "text": "استعمال کردن",
+        "roman": "este'maal kardan"
+      },
+      "iran": {
+        "text": "استفاده کردن",
+        "roman": "estefaadeh kardan"
+      },
+      "note": "هر دو واژه عربی‌تبار اما با ریشه‌های جدا هستند.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-010",
+      "kind": "lexical",
+      "meaning": {
+        "fa": "دانشگاه",
+        "en": "university"
+      },
+      "dari": {
+        "text": "پوهنتون",
+        "roman": "pohantoon"
+      },
+      "iran": {
+        "text": "دانشگاه",
+        "roman": "daneshgah"
+      },
+      "note": "«پوهنتون» از پشتو به دری آمده است. این مورد فقط در یک منبع کم‌اعتبار آمده و باید بازبینی شود.",
+      "status": "needs-review",
+      "sources": [
+        "talkpal"
+      ]
+    },
+    {
+      "id": "dpd-011",
+      "kind": "usage",
+      "meaning": {
+        "fa": "حرف اضافهٔ «در»",
+        "en": "in, at"
+      },
+      "dari": {
+        "text": "در",
+        "roman": "dar"
+      },
+      "iran": {
+        "text": "تو",
+        "roman": "to"
+      },
+      "note": "در فارسی گفتاری ایران «تو» بسیار رایج است؛ «در» رسمی‌تر است.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-012",
+      "kind": "semantic",
+      "meaning": {
+        "fa": "فرزند پسر",
+        "en": "son"
+      },
+      "dari": {
+        "text": "بچه",
+        "roman": "bachah"
+      },
+      "iran": {
+        "text": "پسر",
+        "roman": "pesar"
+      },
+      "note": "در ایران «بچه» به‌معنای کودک است.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-013",
+      "kind": "semantic",
+      "meaning": {
+        "fa": "مفهوم یک واژه",
+        "en": "meaning (of a word)"
+      },
+      "dari": {
+        "text": "مطلب",
+        "roman": "matlab"
+      },
+      "iran": {
+        "text": "معنی",
+        "roman": "ma'ni"
+      },
+      "note": "در ایران «مطلب» به‌معنای محتوا یا موضوع است.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-014",
+      "kind": "pronunciation",
+      "meaning": {
+        "fa": "زمان",
+        "en": "time"
+      },
+      "dari": {
+        "text": "وقت",
+        "roman": "wakht"
+      },
+      "iran": {
+        "text": "وقت",
+        "roman": "vakht"
+      },
+      "note": "در دری «و» مثل w تلفظ می‌شود.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-015",
+      "kind": "pronunciation",
+      "meaning": {
+        "fa": "عدد یک",
+        "en": "one"
+      },
+      "dari": {
+        "text": "یک",
+        "roman": "yak"
+      },
+      "iran": {
+        "text": "یک",
+        "roman": "yek"
+      },
+      "note": "تفاوت مصوت کوتاه.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-016",
+      "kind": "pronunciation",
+      "meaning": {
+        "fa": "شیر (حیوان)",
+        "en": "lion"
+      },
+      "dari": {
+        "text": "شیر",
+        "roman": "sher"
+      },
+      "iran": {
+        "text": "شیر",
+        "roman": "shir"
+      },
+      "note": "در دری «شیرِ حیوان» با «شیرِ نوشیدنی» فرق دارد؛ در ایران هر دو یکسان تلفظ می‌شوند.",
+      "status": "sourced",
+      "sources": [
+        "dd",
+        "wiki-dari"
+      ]
+    },
+    {
+      "id": "dpd-017",
+      "kind": "pronunciation",
+      "meaning": {
+        "fa": "نیرو",
+        "en": "strength"
+      },
+      "dari": {
+        "text": "زور",
+        "roman": "zor"
+      },
+      "iran": {
+        "text": "زور",
+        "roman": "zur"
+      },
+      "note": "تفاوت مصوت بلند.",
+      "status": "sourced",
+      "sources": [
+        "wiki-dari"
+      ]
+    },
+    {
+      "id": "dpd-018",
+      "kind": "pronunciation",
+      "meaning": {
+        "fa": "نوروز",
+        "en": "Nowruz"
+      },
+      "dari": {
+        "text": "نوروز",
+        "roman": "nawroz"
+      },
+      "iran": {
+        "text": "نوروز",
+        "roman": "nowruz"
+      },
+      "note": "تفاوت در دوگانه‌مصوت.",
+      "status": "sourced",
+      "sources": [
+        "wiki-dari"
+      ]
+    },
+    {
+      "id": "dpd-019",
+      "kind": "pronunciation",
+      "meaning": {
+        "fa": "نمی‌دانم",
+        "en": "I don't know"
+      },
+      "dari": {
+        "text": "نمی‌دانم",
+        "roman": "namidaanam"
+      },
+      "iran": {
+        "text": "نمی‌دانم",
+        "roman": "nemidoonam"
+      },
+      "note": "تفاوت مصوت‌ها در تلفظ.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-020",
+      "kind": "colloquial",
+      "meaning": {
+        "fa": "من",
+        "en": "I"
+      },
+      "dari": {
+        "text": "من",
+        "roman": "ma"
+      },
+      "iran": {
+        "text": "من",
+        "roman": "man"
+      },
+      "note": "در دری گفتاری «ن» پایانی افتاده است.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-021",
+      "kind": "colloquial",
+      "meaning": {
+        "fa": "می‌خواهم",
+        "en": "I want"
+      },
+      "dari": {
+        "text": "می‌خواهم",
+        "roman": "mikhaayom"
+      },
+      "iran": {
+        "text": "می‌خواهم",
+        "roman": "mikhaam"
+      },
+      "note": "شکل گفتاری اول‌شخص مفرد.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-022",
+      "kind": "colloquial",
+      "meaning": {
+        "fa": "می‌روم",
+        "en": "I go"
+      },
+      "dari": {
+        "text": "می‌روم",
+        "roman": "mirom"
+      },
+      "iran": {
+        "text": "می‌روم",
+        "roman": "miram"
+      },
+      "note": "شکل گفتاری اول‌شخص مفرد.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-023",
+      "kind": "colloquial",
+      "meaning": {
+        "fa": "می‌گویم",
+        "en": "I say"
+      },
+      "dari": {
+        "text": "می‌گویم",
+        "roman": "migom"
+      },
+      "iran": {
+        "text": "می‌گویم",
+        "roman": "migam"
+      },
+      "note": "شکل گفتاری اول‌شخص مفرد.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-024",
+      "kind": "colloquial",
+      "meaning": {
+        "fa": "می‌کند",
+        "en": "he/she does"
+      },
+      "dari": {
+        "text": "او می‌کنه",
+        "roman": "u mekonah"
+      },
+      "iran": {
+        "text": "او می‌کنه",
+        "roman": "u mikoneh"
+      },
+      "note": "پایانِ «-ه» در دری «ah» و در فارسی ایران «eh» تلفظ می‌شود.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    },
+    {
+      "id": "dpd-025",
+      "kind": "colloquial",
+      "meaning": {
+        "fa": "می‌گوید",
+        "en": "he/she says"
+      },
+      "dari": {
+        "text": "او می‌گه",
+        "roman": "u megah"
+      },
+      "iran": {
+        "text": "او می‌گه",
+        "roman": "u migeh"
+      },
+      "note": "پایانِ «-ه» در دری «ah» و در فارسی ایران «eh» تلفظ می‌شود.",
+      "status": "sourced",
+      "sources": [
+        "dd"
+      ]
+    }
+  ]
+}

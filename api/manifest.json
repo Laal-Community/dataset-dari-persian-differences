@@ -1,0 +1,16 @@
+{
+  "id": "dari-persian-differences",
+  "title": "تفاوت‌های دری و فارسی ایران",
+  "description": "یک API عمومی و رایگان از واژه‌ها، کاربردها و تلفظ‌هایی که در دریِ افغانستان و فارسیِ ایران فرق دارند، همراه با منبع هر مورد",
+  "updatedAt": "2026-12-11",
+  "sourceNote": "Small seed dataset (v0.1) of lexical, semantic, pronunciation and colloquial differences between Afghan Dari and Iranian Persian. Entries come from the sources listed in \"sources\"; only word pairs and pronunciations were taken, notes are original. Romanizations follow the source and are not a standard. Needs native-speaker review; one entry is marked needs-review.",
+  "count": 25,
+  "recordsKey": "entries",
+  "pageSize": 25,
+  "pages": [
+    {
+      "url": "./api/data/page-001.json",
+      "count": 25
+    }
+  ]
+}
