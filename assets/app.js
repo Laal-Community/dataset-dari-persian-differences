@@ -5,7 +5,7 @@
   const state = { manifest:null, records:[], fields:[], page:1, query:"", activeLang:"javascript", loading:false };
   const baseUrl = new URL("./", location.href).href;
   const repoName = (cfg.repository || "").split("/").filter(Boolean).pop() || "ProjectName";
-  const publicBase = new URL(`${repoName}/`, cfg.publicBaseUrl || "https://dari-community.github.io").href;
+  const publicBase = new URL(`${repoName}/`, cfg.publicBaseUrl || "https://laal-community.github.io").href;
   const apiUrl = new URL(cfg.dataUrl, publicBase).href;
   const examples = {
     javascript: `const response = await fetch("${apiUrl}");
@@ -159,7 +159,7 @@ puts data["${cfg.recordsKey}"]`,
     document.documentElement.lang=cfg.locale||"fa";document.documentElement.dir=cfg.direction||"rtl";
     Object.entries(cfg.theme||{}).forEach(([k,v])=>document.documentElement.style.setProperty("--"+({"background":"bg","accentSoft":"accent-soft","line":"line","surface":"surface","ink":"ink","muted":"muted","accent":"accent","code":"code"}[k]||k),v));
     $("datasetId").textContent=cfg.id.toUpperCase();$("datasetTitle").textContent=cfg.title;
-    document.title=`${cfg.title} — Dari Community`;
+    document.title=`${cfg.title} — Laal Community`;
     $("datasetDescription").textContent=cfg.description;$("repoLink").href=cfg.repository;$("sourceLink").href=cfg.repository;
     $("apiUrl").textContent=apiUrl;$("jsonLink").href=apiUrl;
     const response=await fetch(cfg.manifestUrl);

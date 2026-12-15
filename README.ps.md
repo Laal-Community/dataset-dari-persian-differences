@@ -6,21 +6,21 @@
 
 یو عام او وړیا API د هغو **کلمو، کارونو او تلفظونو** چې د افغانستان په دري او د ایران په فارسۍ کې توپیر لري، د هر مورد د سرچینې سره.
 
-دا پروژه د [دري ټولنې (Dari Community)](https://github.com/Dari-Community) د خلاصو معلوماتو برخه ده. معلومات د ثابتو فایلونو په توګه د GitHub Pages له لارې وړاندې کېږي؛ نو د API کلیدي، نوملیکنې یا ځانګړي سرور اړتیا نشته.
+دا پروژه د [لعل کمیونټي (Laal Community)](https://github.com/Laal-Community) د خلاصو معلوماتو برخه ده. معلومات د ثابتو فایلونو په توګه د GitHub Pages له لارې وړاندې کېږي؛ نو د API کلیدي، نوملیکنې یا ځانګړي سرور اړتیا نشته.
 
 > **یادونه:** دا ۰٫۱ نسخه یو کوچنی پیلنی ډیټاسېټ دی چې ۲۵ مواردو لري. هر مورد له یوې یادې شوې سرچینې راغلی او باید د بومي ژبوالو لخوا بیا وکتل شي او پراخ شي. په دې برخه کې لوی چاپي قاموسونه شته، خو له هغو څخه معلومات نه دي کاپي شوي.
 
 ## معلوماتو ته لاسرسی
 
-- د لټون او معلوماتو د ترلاسه کولو پاڼه: <https://dari-community.github.io/dataset-dari-persian-differences/>
-- عام API (بشپړ JSON): <https://dari-community.github.io/dataset-dari-persian-differences/api/dari-persian-differences>
+- د لټون او معلوماتو د ترلاسه کولو پاڼه: <https://laal-community.github.io/dataset-dari-persian-differences/>
+- عام API (بشپړ JSON): <https://laal-community.github.io/dataset-dari-persian-differences/api/dari-persian-differences>
 
 ```bash
-curl -L "https://dari-community.github.io/dataset-dari-persian-differences/api/dari-persian-differences"
+curl -L "https://laal-community.github.io/dataset-dari-persian-differences/api/dari-persian-differences"
 ```
 
 ```js
-const response = await fetch("https://dari-community.github.io/dataset-dari-persian-differences/api/dari-persian-differences");
+const response = await fetch("https://laal-community.github.io/dataset-dari-persian-differences/api/dari-persian-differences");
 const data = await response.json();
 const vocabulary = data.entries.filter((e) => e.kind === "lexical");
 console.log(vocabulary.map((e) => `${e.dari.text} ↔ ${e.iran.text}`));
