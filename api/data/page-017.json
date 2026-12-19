@@ -1,0 +1,532 @@
+[
+  {
+    "id": "dpd-401",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اسلواکی",
+      "en": "Slovakia"
+    },
+    "dari": {
+      "text": "سلواکیا",
+      "roman": "slowaakiyaa"
+    },
+    "iran": {
+      "text": "اسلواکی",
+      "roman": "eslovaaki"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-402",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اسلوونی",
+      "en": "Slovenia"
+    },
+    "dari": {
+      "text": "سلووینیا",
+      "roman": "slowiniyaa"
+    },
+    "iran": {
+      "text": "اسلوونی",
+      "roman": "esloveni"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-403",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کرواسی",
+      "en": "Croatia"
+    },
+    "dari": {
+      "text": "کرواسیا",
+      "roman": "krowaasiyaa"
+    },
+    "iran": {
+      "text": "کرواسی",
+      "roman": "korovaasi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-404",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بوسنی",
+      "en": "Bosnia"
+    },
+    "dari": {
+      "text": "بوسنیا",
+      "roman": "bosniyaa"
+    },
+    "iran": {
+      "text": "بوسنی",
+      "roman": "bosni"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-405",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "رومانی",
+      "en": "Romania"
+    },
+    "dari": {
+      "text": "رومانیا",
+      "roman": "rumaaniyaa"
+    },
+    "iran": {
+      "text": "رومانی",
+      "roman": "rumaani"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-406",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آلبانی",
+      "en": "Albania"
+    },
+    "dari": {
+      "text": "آلبانیا",
+      "roman": "aalbaaniyaa"
+    },
+    "iran": {
+      "text": "آلبانی",
+      "roman": "aalbaani"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-407",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "استونی",
+      "en": "Estonia"
+    },
+    "dari": {
+      "text": "استونیا",
+      "roman": "estoniyaa"
+    },
+    "iran": {
+      "text": "استونی",
+      "roman": "estoni"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-408",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "لتونی",
+      "en": "Latvia"
+    },
+    "dari": {
+      "text": "لاتویا",
+      "roman": "laatwiyaa"
+    },
+    "iran": {
+      "text": "لتونی",
+      "roman": "letoni"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-409",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "لیتوانی",
+      "en": "Lithuania"
+    },
+    "dari": {
+      "text": "لیتوانیا",
+      "roman": "litwaaniyaa"
+    },
+    "iran": {
+      "text": "لیتوانی",
+      "roman": "litvaani"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-410",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مولداوی",
+      "en": "Moldova"
+    },
+    "dari": {
+      "text": "مولداویا",
+      "roman": "moldaawiyaa"
+    },
+    "iran": {
+      "text": "مولداوی",
+      "roman": "moldaavi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-411",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فنلاند",
+      "en": "Finland"
+    },
+    "dari": {
+      "text": "فنلند",
+      "roman": "finland"
+    },
+    "iran": {
+      "text": "فنلاند",
+      "roman": "fanlaand"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-412",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ایسلند",
+      "en": "Iceland"
+    },
+    "dari": {
+      "text": "آیسلند",
+      "roman": "aaysland"
+    },
+    "iran": {
+      "text": "ایسلند",
+      "roman": "island"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-413",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پرتغال",
+      "en": "Portugal"
+    },
+    "dari": {
+      "text": "پرتگال",
+      "roman": "portugaal"
+    },
+    "iran": {
+      "text": "پرتغال",
+      "roman": "porteghaal"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-414",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "استرالیا",
+      "en": "Australia"
+    },
+    "dari": {
+      "text": "آسترالیا",
+      "roman": "aastraaliyaa"
+    },
+    "iran": {
+      "text": "استرالیا",
+      "roman": "ostraaliyaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-415",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اندونزی",
+      "en": "Indonesia"
+    },
+    "dari": {
+      "text": "اندونیزیا",
+      "roman": "andoniziyaa"
+    },
+    "iran": {
+      "text": "اندونزی",
+      "roman": "andonezi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-416",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مالزی",
+      "en": "Malaysia"
+    },
+    "dari": {
+      "text": "مالیزیا",
+      "roman": "maaliziyaa"
+    },
+    "iran": {
+      "text": "مالزی",
+      "roman": "maalezi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-417",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بنگلادش",
+      "en": "Bangladesh"
+    },
+    "dari": {
+      "text": "بنگله‌دیش",
+      "roman": "bangla-desh"
+    },
+    "iran": {
+      "text": "بنگلادش",
+      "roman": "bangelaadesh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-418",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "نپال",
+      "en": "Nepal"
+    },
+    "dari": {
+      "text": "نیپال",
+      "roman": "nepaal"
+    },
+    "iran": {
+      "text": "نپال",
+      "roman": "nepaal"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-419",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کامبوج",
+      "en": "Cambodia"
+    },
+    "dari": {
+      "text": "کمبودیا",
+      "roman": "kambodiyaa"
+    },
+    "iran": {
+      "text": "کامبوج",
+      "roman": "kaamboj"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-420",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مالدیو",
+      "en": "Maldives"
+    },
+    "dari": {
+      "text": "مالدیف",
+      "roman": "maaldif"
+    },
+    "iran": {
+      "text": "مالدیو",
+      "roman": "maaldiv"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-421",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ازبکستان",
+      "en": "Uzbekistan"
+    },
+    "dari": {
+      "text": "ازبیکستان",
+      "roman": "uzbekistaan"
+    },
+    "iran": {
+      "text": "ازبکستان",
+      "roman": "ozbakestaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-422",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تاجیکستان",
+      "en": "Tajikistan"
+    },
+    "dari": {
+      "text": "تاجکستان",
+      "roman": "taajekestaan"
+    },
+    "iran": {
+      "text": "تاجیکستان",
+      "roman": "taajikestaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-423",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "قرقیزستان",
+      "en": "Kyrgyzstan"
+    },
+    "dari": {
+      "text": "قرغیزستان",
+      "roman": "qerghizestaan"
+    },
+    "iran": {
+      "text": "قرقیزستان",
+      "roman": "gherghizestaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-424",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مکزیک",
+      "en": "Mexico"
+    },
+    "dari": {
+      "text": "مکسیکو",
+      "roman": "meksiko"
+    },
+    "iran": {
+      "text": "مکزیک",
+      "roman": "mekzik"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-425",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "برزیل",
+      "en": "Brazil"
+    },
+    "dari": {
+      "text": "برازیل",
+      "roman": "braazil"
+    },
+    "iran": {
+      "text": "برزیل",
+      "roman": "berezil"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  }
+]

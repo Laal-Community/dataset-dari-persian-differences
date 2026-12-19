@@ -1,0 +1,532 @@
+[
+  {
+    "id": "dpd-151",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "راننده",
+      "en": "driver"
+    },
+    "dari": {
+      "text": "دریور",
+      "roman": "drayvar"
+    },
+    "iran": {
+      "text": "راننده",
+      "roman": "raanandeh"
+    },
+    "note": "«موتروان» هم گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-152",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خلبان",
+      "en": "pilot"
+    },
+    "dari": {
+      "text": "پیلوت",
+      "roman": "pilot"
+    },
+    "iran": {
+      "text": "خلبان",
+      "roman": "khalabaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-153",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مکانیک",
+      "en": "mechanic"
+    },
+    "dari": {
+      "text": "مستری",
+      "roman": "mistari"
+    },
+    "iran": {
+      "text": "مکانیک",
+      "roman": "mekaanik"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-154",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مهندس",
+      "en": "engineer"
+    },
+    "dari": {
+      "text": "انجنیر",
+      "roman": "enjinir"
+    },
+    "iran": {
+      "text": "مهندس",
+      "roman": "mohandes"
+    },
+    "note": "«مهندس» در دری هم به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-155",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دکتر، پزشک",
+      "en": "doctor"
+    },
+    "dari": {
+      "text": "داکتر",
+      "roman": "daaktar"
+    },
+    "iran": {
+      "text": "دکتر",
+      "roman": "doktor"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-156",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دندان‌پزشک",
+      "en": "dentist"
+    },
+    "dari": {
+      "text": "داکتر دندان",
+      "roman": "daaktar-e dandaan"
+    },
+    "iran": {
+      "text": "دندان‌پزشک",
+      "roman": "dandaan-pezeshk"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-157",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ژورنالیست، روزنامه‌نگار",
+      "en": "journalist"
+    },
+    "dari": {
+      "text": "جورنالیست",
+      "roman": "jornaalist"
+    },
+    "iran": {
+      "text": "ژورنالیست",
+      "roman": "zhurnaalist"
+    },
+    "note": "املای دری با «ج» است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-158",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گزارشگر",
+      "en": "reporter"
+    },
+    "dari": {
+      "text": "راپورتر",
+      "roman": "raaportar"
+    },
+    "iran": {
+      "text": "گزارشگر",
+      "roman": "gozaareshgar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-159",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گوینده",
+      "en": "announcer"
+    },
+    "dari": {
+      "text": "نطاق",
+      "roman": "nattaagh"
+    },
+    "iran": {
+      "text": "گوینده",
+      "roman": "guyandeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-160",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "منشی",
+      "en": "secretary"
+    },
+    "dari": {
+      "text": "سکرتر",
+      "roman": "sekretar"
+    },
+    "iran": {
+      "text": "منشی",
+      "roman": "monshi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-161",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "غیرنظامی",
+      "en": "civilian"
+    },
+    "dari": {
+      "text": "ملکی",
+      "roman": "mulki"
+    },
+    "iran": {
+      "text": "غیرنظامی",
+      "roman": "gheyr-nezaami"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-162",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "معتاد",
+      "en": "addict"
+    },
+    "dari": {
+      "text": "چرسی",
+      "roman": "charsi"
+    },
+    "iran": {
+      "text": "معتاد",
+      "roman": "mo'taad"
+    },
+    "note": "«چرس» نام نوعی مادهٔ مخدر است.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-163",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سبیل",
+      "en": "moustache"
+    },
+    "dari": {
+      "text": "بروت",
+      "roman": "burut"
+    },
+    "iran": {
+      "text": "سبیل",
+      "roman": "sebil"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-164",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "لثه",
+      "en": "gums"
+    },
+    "dari": {
+      "text": "بیره",
+      "roman": "bira"
+    },
+    "iran": {
+      "text": "لثه",
+      "roman": "lasseh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-165",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بینی",
+      "en": "nose"
+    },
+    "dari": {
+      "text": "بینی",
+      "roman": "bini"
+    },
+    "iran": {
+      "text": "دماغ",
+      "roman": "damaagh"
+    },
+    "note": "«بینی» در ایران هم هست، اما در گفتار «دماغ» رایج است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-166",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "زگیل",
+      "en": "wart"
+    },
+    "dari": {
+      "text": "میخک",
+      "roman": "mekhak"
+    },
+    "iran": {
+      "text": "زگیل",
+      "roman": "zegil"
+    },
+    "note": "در فارسی ایران «میخک» نام گیاه و ادویه است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-167",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "یبوست",
+      "en": "constipation"
+    },
+    "dari": {
+      "text": "قبض",
+      "roman": "qabz"
+    },
+    "iran": {
+      "text": "یبوست",
+      "roman": "yobusat"
+    },
+    "note": "در فارسی ایران «قبض» به رسید و صورت‌حساب گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-168",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "داروخانه",
+      "en": "pharmacy"
+    },
+    "dari": {
+      "text": "دواخانه",
+      "roman": "dawaakhaana"
+    },
+    "iran": {
+      "text": "داروخانه",
+      "roman": "daarukhaaneh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-169",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دارو",
+      "en": "medicine"
+    },
+    "dari": {
+      "text": "دوا",
+      "roman": "dawaa"
+    },
+    "iran": {
+      "text": "دارو",
+      "roman": "daaru"
+    },
+    "note": "«دوا» در ایران هم شناخته است، اما «دارو» رسمی‌تر است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-170",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مطب",
+      "en": "doctor's office, clinic"
+    },
+    "dari": {
+      "text": "معاینه‌خانه",
+      "roman": "mu'aayena-khaana"
+    },
+    "iran": {
+      "text": "مطب",
+      "roman": "matab"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-171",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "درمانگاه",
+      "en": "clinic"
+    },
+    "dari": {
+      "text": "کلینیک",
+      "roman": "kilinik"
+    },
+    "iran": {
+      "text": "درمانگاه",
+      "roman": "darmaangaah"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-172",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "درمان",
+      "en": "medical treatment"
+    },
+    "dari": {
+      "text": "تداوی",
+      "roman": "tadaawi"
+    },
+    "iran": {
+      "text": "درمان",
+      "roman": "darmaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-173",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بهداشت، سلامت",
+      "en": "health"
+    },
+    "dari": {
+      "text": "صحت",
+      "roman": "sehhat"
+    },
+    "iran": {
+      "text": "بهداشت",
+      "roman": "behdaasht"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-174",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "چسب زخم",
+      "en": "plaster, band-aid"
+    },
+    "dari": {
+      "text": "پلاستر",
+      "roman": "plaastar"
+    },
+    "iran": {
+      "text": "چسب زخم",
+      "roman": "chasb-e zakhm"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-175",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "واکسن",
+      "en": "vaccine"
+    },
+    "dari": {
+      "text": "واکسین",
+      "roman": "waaksin"
+    },
+    "iran": {
+      "text": "واکسن",
+      "roman": "vaaksan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  }
+]

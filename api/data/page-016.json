@@ -1,0 +1,557 @@
+[
+  {
+    "id": "dpd-376",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه نخست سال خورشیدی",
+      "en": "1st solar month (Farvardin)"
+    },
+    "dari": {
+      "text": "حمل",
+      "roman": "hamal"
+    },
+    "iran": {
+      "text": "فروردین",
+      "roman": "farvardin"
+    },
+    "note": "در افغانستان ماه‌های خورشیدی به نام برج‌های فلکی خوانده می‌شوند.",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran",
+      "wiktionary",
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-377",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه دوم سال خورشیدی",
+      "en": "2nd solar month (Ordibehesht)"
+    },
+    "dari": {
+      "text": "ثور",
+      "roman": "sawr"
+    },
+    "iran": {
+      "text": "اردیبهشت",
+      "roman": "ordibehesht"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran",
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-378",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه سوم سال خورشیدی",
+      "en": "3rd solar month (Khordad)"
+    },
+    "dari": {
+      "text": "جوزا",
+      "roman": "jawzaa"
+    },
+    "iran": {
+      "text": "خرداد",
+      "roman": "khordaad"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-379",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه چهارم سال خورشیدی",
+      "en": "4th solar month (Tir)"
+    },
+    "dari": {
+      "text": "سرطان",
+      "roman": "sarataan"
+    },
+    "iran": {
+      "text": "تیر",
+      "roman": "tir"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-380",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه پنجم سال خورشیدی",
+      "en": "5th solar month (Mordad)"
+    },
+    "dari": {
+      "text": "اسد",
+      "roman": "asad"
+    },
+    "iran": {
+      "text": "مرداد",
+      "roman": "mordaad"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-381",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه ششم سال خورشیدی",
+      "en": "6th solar month (Shahrivar)"
+    },
+    "dari": {
+      "text": "سنبله",
+      "roman": "sunbula"
+    },
+    "iran": {
+      "text": "شهریور",
+      "roman": "shahrivar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran",
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-382",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه هفتم سال خورشیدی",
+      "en": "7th solar month (Mehr)"
+    },
+    "dari": {
+      "text": "میزان",
+      "roman": "mizaan"
+    },
+    "iran": {
+      "text": "مهر",
+      "roman": "mehr"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran",
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-383",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه هشتم سال خورشیدی",
+      "en": "8th solar month (Aban)"
+    },
+    "dari": {
+      "text": "عقرب",
+      "roman": "aqrab"
+    },
+    "iran": {
+      "text": "آبان",
+      "roman": "aabaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-384",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه نهم سال خورشیدی",
+      "en": "9th solar month (Azar)"
+    },
+    "dari": {
+      "text": "قوس",
+      "roman": "qaws"
+    },
+    "iran": {
+      "text": "آذر",
+      "roman": "aazar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-385",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه دهم سال خورشیدی",
+      "en": "10th solar month (Dey)"
+    },
+    "dari": {
+      "text": "جدی",
+      "roman": "jadi"
+    },
+    "iran": {
+      "text": "دی",
+      "roman": "dey"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran",
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-386",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه یازدهم سال خورشیدی",
+      "en": "11th solar month (Bahman)"
+    },
+    "dari": {
+      "text": "دلو",
+      "roman": "dalw"
+    },
+    "iran": {
+      "text": "بهمن",
+      "roman": "bahman"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-387",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه دوازدهم سال خورشیدی",
+      "en": "12th solar month (Esfand)"
+    },
+    "dari": {
+      "text": "حوت",
+      "roman": "hut"
+    },
+    "iran": {
+      "text": "اسفند",
+      "roman": "esfand"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiki-solar-hijri",
+      "fawiki-afghan-iran",
+      "wiktionary-appendix",
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-388",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دویست",
+      "en": "two hundred"
+    },
+    "dari": {
+      "text": "دوصد",
+      "roman": "du-sad"
+    },
+    "iran": {
+      "text": "دویست",
+      "roman": "devist"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-389",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سیصد",
+      "en": "three hundred"
+    },
+    "dari": {
+      "text": "سه‌صد",
+      "roman": "se-sad"
+    },
+    "iran": {
+      "text": "سیصد",
+      "roman": "sisad"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-390",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پانصد",
+      "en": "five hundred"
+    },
+    "dari": {
+      "text": "پنج‌صد",
+      "roman": "panj-sad"
+    },
+    "iran": {
+      "text": "پانصد",
+      "roman": "paansad"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-391",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آلمان",
+      "en": "Germany"
+    },
+    "dari": {
+      "text": "جرمنی",
+      "roman": "jarmani"
+    },
+    "iran": {
+      "text": "آلمان",
+      "roman": "aalmaan"
+    },
+    "note": "نام کشورها در دری بیشتر از انگلیسی و در فارسی ایران از فرانسوی گرفته شده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-392",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ژاپن",
+      "en": "Japan"
+    },
+    "dari": {
+      "text": "جاپان",
+      "roman": "jaapaan"
+    },
+    "iran": {
+      "text": "ژاپن",
+      "roman": "zhaapon"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-393",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اسپانیا",
+      "en": "Spain"
+    },
+    "dari": {
+      "text": "هسپانیه",
+      "roman": "haspaaniya"
+    },
+    "iran": {
+      "text": "اسپانیا",
+      "roman": "espaaniyaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-394",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کره",
+      "en": "Korea"
+    },
+    "dari": {
+      "text": "کوریا",
+      "roman": "koriyaa"
+    },
+    "iran": {
+      "text": "کره",
+      "roman": "koreh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-395",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کرهٔ جنوبی",
+      "en": "South Korea"
+    },
+    "dari": {
+      "text": "کوریای جنوبی",
+      "roman": "koriyaa-ye jonubi"
+    },
+    "iran": {
+      "text": "کرهٔ جنوبی",
+      "roman": "koreh-ye jonubi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-396",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سوئد",
+      "en": "Sweden"
+    },
+    "dari": {
+      "text": "سویدن",
+      "roman": "swiden"
+    },
+    "iran": {
+      "text": "سوئد",
+      "roman": "su'ed"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-397",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "نروژ",
+      "en": "Norway"
+    },
+    "dari": {
+      "text": "ناروی",
+      "roman": "naarway"
+    },
+    "iran": {
+      "text": "نروژ",
+      "roman": "norvezh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-398",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دانمارک",
+      "en": "Denmark"
+    },
+    "dari": {
+      "text": "دنمارک",
+      "roman": "denmaark"
+    },
+    "iran": {
+      "text": "دانمارک",
+      "roman": "daanmaark"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-399",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بلژیک",
+      "en": "Belgium"
+    },
+    "dari": {
+      "text": "بلجیم",
+      "roman": "beljim"
+    },
+    "iran": {
+      "text": "بلژیک",
+      "roman": "belzhik"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-400",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سوئیس",
+      "en": "Switzerland"
+    },
+    "dari": {
+      "text": "سویس",
+      "roman": "swis"
+    },
+    "iran": {
+      "text": "سوئیس",
+      "roman": "su'is"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  }
+]

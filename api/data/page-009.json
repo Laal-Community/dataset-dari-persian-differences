@@ -1,0 +1,541 @@
+[
+  {
+    "id": "dpd-201",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "جاده، خیابان",
+      "en": "road, street"
+    },
+    "dari": {
+      "text": "سرک",
+      "roman": "sarak"
+    },
+    "iran": {
+      "text": "جاده",
+      "roman": "jaaddeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-202",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بزرگراه",
+      "en": "highway"
+    },
+    "dari": {
+      "text": "شاهراه",
+      "roman": "shaahraah"
+    },
+    "iran": {
+      "text": "بزرگراه",
+      "roman": "bozorgraah"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-203",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "میدان، چهارراه",
+      "en": "square, intersection"
+    },
+    "dari": {
+      "text": "چوک",
+      "roman": "chawk"
+    },
+    "iran": {
+      "text": "میدان",
+      "roman": "meydaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-204",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بلیت",
+      "en": "ticket"
+    },
+    "dari": {
+      "text": "تکت",
+      "roman": "tekat"
+    },
+    "iran": {
+      "text": "بلیت",
+      "roman": "belit"
+    },
+    "note": "وام از انگلیسی ticket در دری.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran",
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-205",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تمبر",
+      "en": "postage stamp"
+    },
+    "dari": {
+      "text": "تکت پستی",
+      "roman": "tekat-e posti"
+    },
+    "iran": {
+      "text": "تمبر",
+      "roman": "tambr"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-206",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پست",
+      "en": "post, mail"
+    },
+    "dari": {
+      "text": "پسته",
+      "roman": "posta"
+    },
+    "iran": {
+      "text": "پست",
+      "roman": "post"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-207",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ادارهٔ پست",
+      "en": "post office"
+    },
+    "dari": {
+      "text": "پسته‌خانه",
+      "roman": "posta-khaana"
+    },
+    "iran": {
+      "text": "ادارهٔ پست",
+      "roman": "edaareh-ye post"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-208",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پستچی",
+      "en": "postman"
+    },
+    "dari": {
+      "text": "پسته‌رسان",
+      "roman": "posta-resaan"
+    },
+    "iran": {
+      "text": "پستچی",
+      "roman": "postchi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-209",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "هتل",
+      "en": "hotel"
+    },
+    "dari": {
+      "text": "هوتل",
+      "roman": "hotal"
+    },
+    "iran": {
+      "text": "هتل",
+      "roman": "hotel"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-210",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "رستوران",
+      "en": "restaurant"
+    },
+    "dari": {
+      "text": "رستورانت",
+      "roman": "restoraant"
+    },
+    "iran": {
+      "text": "رستوران",
+      "roman": "restoraan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-211",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بازار، مرکز خرید",
+      "en": "market, shopping centre"
+    },
+    "dari": {
+      "text": "مارکیت",
+      "roman": "maarket"
+    },
+    "iran": {
+      "text": "بازار",
+      "roman": "baazaar"
+    },
+    "note": "«مارکیت» از انگلیسی market آمده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-212",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "انبار",
+      "en": "warehouse"
+    },
+    "dari": {
+      "text": "گدام",
+      "roman": "godaam"
+    },
+    "iran": {
+      "text": "انبار",
+      "roman": "anbaar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-213",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خرید",
+      "en": "shopping"
+    },
+    "dari": {
+      "text": "سودا",
+      "roman": "sawdaa"
+    },
+    "iran": {
+      "text": "خرید",
+      "roman": "kharid"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-214",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کارخانه",
+      "en": "factory"
+    },
+    "dari": {
+      "text": "فابریکه",
+      "roman": "faabrika"
+    },
+    "iran": {
+      "text": "کارخانه",
+      "roman": "kaarkhaaneh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-215",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سیمان",
+      "en": "cement"
+    },
+    "dari": {
+      "text": "سمنت",
+      "roman": "sement"
+    },
+    "iran": {
+      "text": "سیمان",
+      "roman": "simaan"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-216",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بتن",
+      "en": "concrete"
+    },
+    "dari": {
+      "text": "کانکریت",
+      "roman": "kaankrit"
+    },
+    "iran": {
+      "text": "بتن",
+      "roman": "beton"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-217",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تابلو، نشان",
+      "en": "signboard"
+    },
+    "dari": {
+      "text": "لوحه",
+      "roman": "lawha"
+    },
+    "iran": {
+      "text": "تابلو",
+      "roman": "taablo"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-218",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "نردبان، پله",
+      "en": "ladder, stairs"
+    },
+    "dari": {
+      "text": "زینه",
+      "roman": "zina"
+    },
+    "iran": {
+      "text": "نردبان",
+      "roman": "nardebaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-219",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "درشکه، کالسکه",
+      "en": "horse carriage"
+    },
+    "dari": {
+      "text": "گادی",
+      "roman": "gaadi"
+    },
+    "iran": {
+      "text": "درشکه",
+      "roman": "doroshkeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-220",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مدرسه",
+      "en": "school"
+    },
+    "dari": {
+      "text": "مکتب",
+      "roman": "maktab"
+    },
+    "iran": {
+      "text": "مدرسه",
+      "roman": "madreseh"
+    },
+    "note": "در ایران «مکتب» به مکتب‌خانه‌های قدیم گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "lpo-dari-vs-farsi",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-221",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دبیرستان",
+      "en": "high school"
+    },
+    "dari": {
+      "text": "لیسه",
+      "roman": "lisa"
+    },
+    "iran": {
+      "text": "دبیرستان",
+      "roman": "dabirestaan"
+    },
+    "note": "«لیسه» از فرانسوی lycée آمده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-222",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دانشکده",
+      "en": "faculty (of a university)"
+    },
+    "dari": {
+      "text": "فاکولته",
+      "roman": "faakulta"
+    },
+    "iran": {
+      "text": "دانشکده",
+      "roman": "daaneshkadeh"
+    },
+    "note": "«پوهنځی» هم در افغانستان به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-223",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کلاس درس",
+      "en": "class (school)"
+    },
+    "dari": {
+      "text": "صنف",
+      "roman": "senf"
+    },
+    "iran": {
+      "text": "کلاس",
+      "roman": "kelaas"
+    },
+    "note": "در فارسی ایران «صنف» به معنای گروه پیشه‌وران است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-224",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تکلیف، مشق",
+      "en": "homework"
+    },
+    "dari": {
+      "text": "کارخانگی",
+      "roman": "kaar-e khaanagi"
+    },
+    "iran": {
+      "text": "مشق",
+      "roman": "mashgh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-225",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خوابگاه دانشجویی",
+      "en": "dormitory"
+    },
+    "dari": {
+      "text": "لیلیه",
+      "roman": "layliya"
+    },
+    "iran": {
+      "text": "خوابگاه",
+      "roman": "khaabgaah"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "dpd-301",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "روشن کردن (دستگاه)",
+      "en": "to turn on (a device)"
+    },
+    "dari": {
+      "text": "داغ کردن",
+      "roman": "daagh kardan"
+    },
+    "iran": {
+      "text": "روشن کردن",
+      "roman": "rowshan kardan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-302",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خاموش کردن (دستگاه)",
+      "en": "to turn off (a device)"
+    },
+    "dari": {
+      "text": "گل کردن",
+      "roman": "gul kardan"
+    },
+    "iran": {
+      "text": "خاموش کردن",
+      "roman": "khaamush kardan"
+    },
+    "note": "در فارسی ایران «گل کردن» معنای دیگری دارد.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-303",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "هل دادن",
+      "en": "to push"
+    },
+    "dari": {
+      "text": "تیله کردن",
+      "roman": "tela kardan"
+    },
+    "iran": {
+      "text": "هل دادن",
+      "roman": "hol daadan"
+    },
+    "note": "«تیله» از پشتو آمده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-304",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پرسیدن",
+      "en": "to ask"
+    },
+    "dari": {
+      "text": "پرسان کردن",
+      "roman": "porsaan kardan"
+    },
+    "iran": {
+      "text": "پرسیدن",
+      "roman": "porsidan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-305",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "برگشتن",
+      "en": "to return, come back"
+    },
+    "dari": {
+      "text": "پس آمدن",
+      "roman": "pas aamadan"
+    },
+    "iran": {
+      "text": "برگشتن",
+      "roman": "bargashtan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-306",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بزرگ شدن",
+      "en": "to grow up"
+    },
+    "dari": {
+      "text": "کلان شدن",
+      "roman": "kalaan shodan"
+    },
+    "iran": {
+      "text": "بزرگ شدن",
+      "roman": "bozorg shodan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-307",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خرد کردن، شکستن",
+      "en": "to break, smash"
+    },
+    "dari": {
+      "text": "میده کردن",
+      "roman": "mayda kardan"
+    },
+    "iran": {
+      "text": "خرد کردن",
+      "roman": "khord kardan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-308",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ترکیدن",
+      "en": "to burst"
+    },
+    "dari": {
+      "text": "کفیدن",
+      "roman": "kafidan"
+    },
+    "iran": {
+      "text": "ترکیدن",
+      "roman": "tarakidan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-309",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پریدن",
+      "en": "to jump"
+    },
+    "dari": {
+      "text": "خیز زدن",
+      "roman": "khez zadan"
+    },
+    "iran": {
+      "text": "پریدن",
+      "roman": "paridan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-310",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خفه شدن (ساکت شدن، بی‌ادبانه)",
+      "en": "to shut up"
+    },
+    "dari": {
+      "text": "چپ شدن",
+      "roman": "chup shodan"
+    },
+    "iran": {
+      "text": "خفه شدن",
+      "roman": "khafeh shodan"
+    },
+    "note": "بی‌ادبانه است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-311",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سیگار کشیدن",
+      "en": "to smoke"
+    },
+    "dari": {
+      "text": "سگرت کشیدن",
+      "roman": "segret kashidan"
+    },
+    "iran": {
+      "text": "سیگار کشیدن",
+      "roman": "sigaar keshidan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-312",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "حاضر، آماده",
+      "en": "ready"
+    },
+    "dari": {
+      "text": "تیار",
+      "roman": "tayaar"
+    },
+    "iran": {
+      "text": "حاضر",
+      "roman": "haazer"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-313",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خسته",
+      "en": "tired"
+    },
+    "dari": {
+      "text": "مانده",
+      "roman": "maanda"
+    },
+    "iran": {
+      "text": "خسته",
+      "roman": "khasteh"
+    },
+    "note": "در فارسی کهن «خسته» به معنای زخمی بود.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-314",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بزرگ",
+      "en": "big"
+    },
+    "dari": {
+      "text": "کلان",
+      "roman": "kalaan"
+    },
+    "iran": {
+      "text": "بزرگ",
+      "roman": "bozorg"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-315",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کوچک",
+      "en": "small"
+    },
+    "dari": {
+      "text": "خرد",
+      "roman": "khurd"
+    },
+    "iran": {
+      "text": "کوچک",
+      "roman": "kuchek"
+    },
+    "note": "در ایران «خرد» بیشتر برای ریزبودن به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-316",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کثیف",
+      "en": "dirty"
+    },
+    "dari": {
+      "text": "چتل",
+      "roman": "chatal"
+    },
+    "iran": {
+      "text": "کثیف",
+      "roman": "kasif"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-317",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کثافت",
+      "en": "dirt, filth"
+    },
+    "dari": {
+      "text": "چتلی",
+      "roman": "chatali"
+    },
+    "iran": {
+      "text": "کثافت",
+      "roman": "kesaafat"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-318",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "عمیق، گود",
+      "en": "deep"
+    },
+    "dari": {
+      "text": "چقر",
+      "roman": "chuqur"
+    },
+    "iran": {
+      "text": "عمیق",
+      "roman": "amigh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-319",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "زیبا، خوشگل",
+      "en": "beautiful"
+    },
+    "dari": {
+      "text": "مقبول",
+      "roman": "maqbul"
+    },
+    "iran": {
+      "text": "خوشگل",
+      "roman": "khoshgel"
+    },
+    "note": "در فارسی ایران «مقبول» به معنای پذیرفته‌شده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-320",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "زشت",
+      "en": "ugly"
+    },
+    "dari": {
+      "text": "بدرنگ",
+      "roman": "badrang"
+    },
+    "iran": {
+      "text": "زشت",
+      "roman": "zesht"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-321",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شلوغ",
+      "en": "crowded"
+    },
+    "dari": {
+      "text": "بیروبار",
+      "roman": "bir-o-baar"
+    },
+    "iran": {
+      "text": "شلوغ",
+      "roman": "sholugh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-322",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خاکستری",
+      "en": "grey"
+    },
+    "dari": {
+      "text": "فولادی",
+      "roman": "fulaadi"
+    },
+    "iran": {
+      "text": "خاکستری",
+      "roman": "khaakestari"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-323",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "قهوه‌ای",
+      "en": "brown"
+    },
+    "dari": {
+      "text": "نسواری",
+      "roman": "naswaari"
+    },
+    "iran": {
+      "text": "قهوه‌ای",
+      "roman": "ghahveh-i"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-324",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "صورتی",
+      "en": "pink"
+    },
+    "dari": {
+      "text": "گلابی",
+      "roman": "gulaabi"
+    },
+    "iran": {
+      "text": "صورتی",
+      "roman": "surati"
+    },
+    "note": "در فارسی ایران «گلابی» نام میوه است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-325",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دوبرابر",
+      "en": "double"
+    },
+    "dari": {
+      "text": "دبل",
+      "roman": "dabal"
+    },
+    "iran": {
+      "text": "دوبرابر",
+      "roman": "dobaraabar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  }
+]

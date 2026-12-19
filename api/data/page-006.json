@@ -1,0 +1,541 @@
+[
+  {
+    "id": "dpd-126",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "عقرب",
+      "en": "scorpion"
+    },
+    "dari": {
+      "text": "کژدم",
+      "roman": "kazhdom"
+    },
+    "iran": {
+      "text": "عقرب",
+      "roman": "aghrab"
+    },
+    "note": "«کژدم» واژهٔ کهن فارسی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-127",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سوسک",
+      "en": "cockroach"
+    },
+    "dari": {
+      "text": "مادرکیکان",
+      "roman": "maadar-kaykaan"
+    },
+    "iran": {
+      "text": "سوسک",
+      "roman": "susk"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-128",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کک",
+      "en": "flea"
+    },
+    "dari": {
+      "text": "کیک",
+      "roman": "kayk"
+    },
+    "iran": {
+      "text": "کک",
+      "roman": "kak"
+    },
+    "note": "در فارسی ایران «کیک» نوعی شیرینی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-129",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پرستو",
+      "en": "swallow (bird)"
+    },
+    "dari": {
+      "text": "غچی",
+      "roman": "ghuchi"
+    },
+    "iran": {
+      "text": "پرستو",
+      "roman": "parastu"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-130",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مارمولک",
+      "en": "lizard"
+    },
+    "dari": {
+      "text": "چلپاسه",
+      "roman": "chalpaasa"
+    },
+    "iran": {
+      "text": "مارمولک",
+      "roman": "maarmulak"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-131",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "یوزپلنگ",
+      "en": "cheetah"
+    },
+    "dari": {
+      "text": "چیتا",
+      "roman": "cheetaa"
+    },
+    "iran": {
+      "text": "یوزپلنگ",
+      "roman": "yuzpalang"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-132",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "زنبور عسل",
+      "en": "bee"
+    },
+    "dari": {
+      "text": "کلیز",
+      "roman": "kaliz"
+    },
+    "iran": {
+      "text": "زنبور",
+      "roman": "zanbur"
+    },
+    "note": "در دری و گویش‌های خراسانی مانده؛ در ایران کهنه است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-133",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تگرگ",
+      "en": "hail"
+    },
+    "dari": {
+      "text": "ژاله",
+      "roman": "zhaala"
+    },
+    "iran": {
+      "text": "تگرگ",
+      "roman": "tagarg"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-134",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماسه، شن",
+      "en": "sand"
+    },
+    "dari": {
+      "text": "ریگ",
+      "roman": "reg"
+    },
+    "iran": {
+      "text": "ماسه",
+      "roman": "maaseh"
+    },
+    "note": "«ریگ» در ایران بیشتر به سنگریزه گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-135",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مه",
+      "en": "fog, mist"
+    },
+    "dari": {
+      "text": "غبار",
+      "roman": "ghubaar"
+    },
+    "iran": {
+      "text": "مه",
+      "roman": "meh"
+    },
+    "note": "در فارسی ایران «غبار» به معنای گردوخاک است.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-136",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شبدر",
+      "en": "clover"
+    },
+    "dari": {
+      "text": "شفتل",
+      "roman": "shaftal"
+    },
+    "iran": {
+      "text": "شبدر",
+      "roman": "shabdar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-137",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سد",
+      "en": "dam"
+    },
+    "dari": {
+      "text": "بند",
+      "roman": "band"
+    },
+    "iran": {
+      "text": "سد",
+      "roman": "sadd"
+    },
+    "note": "«بند» در ایران هم در نام‌های کهن سدها آمده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-138",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "قنات",
+      "en": "qanat, underground channel"
+    },
+    "dari": {
+      "text": "کاریز",
+      "roman": "kaarez"
+    },
+    "iran": {
+      "text": "قنات",
+      "roman": "ghanaat"
+    },
+    "note": "«کاریز» در شرق ایران هم به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-139",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "عمو",
+      "en": "paternal uncle"
+    },
+    "dari": {
+      "text": "کاکا",
+      "roman": "kaakaa"
+    },
+    "iran": {
+      "text": "عمو",
+      "roman": "amu"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-140",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دایی",
+      "en": "maternal uncle"
+    },
+    "dari": {
+      "text": "ماما",
+      "roman": "maamaa"
+    },
+    "iran": {
+      "text": "دایی",
+      "roman": "daayi"
+    },
+    "note": "در فارسی ایران «ماما» به معنای قابله است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-141",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مادربزرگ",
+      "en": "grandmother"
+    },
+    "dari": {
+      "text": "بی‌بی",
+      "roman": "bibi"
+    },
+    "iran": {
+      "text": "مادربزرگ",
+      "roman": "maadarbozorg"
+    },
+    "note": "در دری «مادرکلان» هم گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-142",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "نوه",
+      "en": "grandchild"
+    },
+    "dari": {
+      "text": "نواسه",
+      "roman": "nawaasa"
+    },
+    "iran": {
+      "text": "نوه",
+      "roman": "naveh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-143",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مادرزن، مادرشوهر",
+      "en": "mother-in-law"
+    },
+    "dari": {
+      "text": "خشو",
+      "roman": "khushu"
+    },
+    "iran": {
+      "text": "مادرزن",
+      "roman": "maadarzan"
+    },
+    "note": "«خشو» برای مادرِ همسر به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-144",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "برادرشوهر",
+      "en": "brother-in-law (husband's brother)"
+    },
+    "dari": {
+      "text": "هیور",
+      "roman": "hewar"
+    },
+    "iran": {
+      "text": "برادرشوهر",
+      "roman": "baraadar-showhar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-145",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شوهرخواهر",
+      "en": "brother-in-law (sister's husband)"
+    },
+    "dari": {
+      "text": "یزنه",
+      "roman": "yazna"
+    },
+    "iran": {
+      "text": "شوهرخواهر",
+      "roman": "showhar-khaahar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-146",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "داداش، برادر بزرگ",
+      "en": "elder brother"
+    },
+    "dari": {
+      "text": "لالا",
+      "roman": "laalaa"
+    },
+    "iran": {
+      "text": "داداش",
+      "roman": "daadaash"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-147",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بچهٔ کوچک، کودک",
+      "en": "small child, baby"
+    },
+    "dari": {
+      "text": "اشتک",
+      "roman": "ushtuk"
+    },
+    "iran": {
+      "text": "بچه",
+      "roman": "bacheh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-148",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "هم‌وطن",
+      "en": "compatriot"
+    },
+    "dari": {
+      "text": "وطن‌دار",
+      "roman": "watandaar"
+    },
+    "iran": {
+      "text": "هم‌وطن",
+      "roman": "hamvatan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-149",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دانش‌آموز",
+      "en": "school pupil"
+    },
+    "dari": {
+      "text": "متعلم",
+      "roman": "muta'allem"
+    },
+    "iran": {
+      "text": "دانش‌آموز",
+      "roman": "daanesh-aamuz"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-150",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دانشجو",
+      "en": "university student"
+    },
+    "dari": {
+      "text": "محصل",
+      "roman": "muhassel"
+    },
+    "iran": {
+      "text": "دانشجو",
+      "roman": "daaneshju"
+    },
+    "note": "در ایران «محصل» به‌طور عام به شاگرد مدرسه گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  }
+]

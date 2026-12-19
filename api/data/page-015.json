@@ -1,0 +1,550 @@
+[
+  {
+    "id": "dpd-351",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مهمانی",
+      "en": "party"
+    },
+    "dari": {
+      "text": "محفل",
+      "roman": "mahfel"
+    },
+    "iran": {
+      "text": "مهمانی",
+      "roman": "mehmaani"
+    },
+    "note": "در فارسی ایران «محفل» به معنای انجمن و حلقه است.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-352",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "قربانی کردن خود (تعارف)",
+      "en": "\"may I be sacrificed for you\" (polite formula)"
+    },
+    "dari": {
+      "text": "قربانت شوم",
+      "roman": "qurbaanet shawom"
+    },
+    "iran": {
+      "text": "قربونت برم",
+      "roman": "ghorbunet beram"
+    },
+    "note": "در ایران با فعل «رفتن» ساخته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-353",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "انگلیسی (زبان و مردم)",
+      "en": "English"
+    },
+    "dari": {
+      "text": "انگریزی",
+      "roman": "angrezi"
+    },
+    "iran": {
+      "text": "انگلیسی",
+      "roman": "engelisi"
+    },
+    "note": "گفتاری است؛ «انگلیسی» هم در دری رایج است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-354",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تلفن",
+      "en": "telephone"
+    },
+    "dari": {
+      "text": "تیلفون",
+      "roman": "telefun"
+    },
+    "iran": {
+      "text": "تلفن",
+      "roman": "telefon"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-355",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اینترنت",
+      "en": "internet"
+    },
+    "dari": {
+      "text": "انترنیت",
+      "roman": "internet"
+    },
+    "iran": {
+      "text": "اینترنت",
+      "roman": "internet"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-356",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شماره",
+      "en": "number"
+    },
+    "dari": {
+      "text": "نمبر",
+      "roman": "nambar"
+    },
+    "iran": {
+      "text": "شماره",
+      "roman": "shomaareh"
+    },
+    "note": "«نمبر» از انگلیسی number و غیررسمی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-357",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تکنیک، فن",
+      "en": "technique"
+    },
+    "dari": {
+      "text": "تخنیک",
+      "roman": "takhnik"
+    },
+    "iran": {
+      "text": "تکنیک",
+      "roman": "teknik"
+    },
+    "note": "«تخنیک» از روسی آمده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-358",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فنی",
+      "en": "technical"
+    },
+    "dari": {
+      "text": "تخنیکی",
+      "roman": "takhniki"
+    },
+    "iran": {
+      "text": "فنی",
+      "roman": "fanni"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-359",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فرهنگ",
+      "en": "culture"
+    },
+    "dari": {
+      "text": "کولتور",
+      "roman": "kultur"
+    },
+    "iran": {
+      "text": "فرهنگ",
+      "roman": "farhang"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-360",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "منو (رستوران)",
+      "en": "menu"
+    },
+    "dari": {
+      "text": "مینو",
+      "roman": "minu"
+    },
+    "iran": {
+      "text": "منو",
+      "roman": "menu"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-361",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "استراتژی",
+      "en": "strategy"
+    },
+    "dari": {
+      "text": "ستراتژی",
+      "roman": "straatezhi"
+    },
+    "iran": {
+      "text": "استراتژی",
+      "roman": "esteraatezhi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-362",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کنترل",
+      "en": "control"
+    },
+    "dari": {
+      "text": "کنترول",
+      "roman": "kontrol"
+    },
+    "iran": {
+      "text": "کنترل",
+      "roman": "kontrol"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-363",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "باشگاه",
+      "en": "club"
+    },
+    "dari": {
+      "text": "کلب",
+      "roman": "kalab"
+    },
+    "iran": {
+      "text": "باشگاه",
+      "roman": "baashgaah"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-364",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه ژانویه",
+      "en": "January"
+    },
+    "dari": {
+      "text": "جنوری",
+      "roman": "janwari"
+    },
+    "iran": {
+      "text": "ژانویه",
+      "roman": "zhaanviyeh"
+    },
+    "note": "نام ماه‌های میلادی در دری از انگلیسی و در فارسی ایران از فرانسوی گرفته شده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-365",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه فوریه",
+      "en": "February"
+    },
+    "dari": {
+      "text": "فبروری",
+      "roman": "febrowari"
+    },
+    "iran": {
+      "text": "فوریه",
+      "roman": "fevriyeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-366",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه مارس",
+      "en": "March"
+    },
+    "dari": {
+      "text": "مارچ",
+      "roman": "maarch"
+    },
+    "iran": {
+      "text": "مارس",
+      "roman": "maars"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-367",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه آوریل",
+      "en": "April"
+    },
+    "dari": {
+      "text": "اپریل",
+      "roman": "april"
+    },
+    "iran": {
+      "text": "آوریل",
+      "roman": "aavril"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-368",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه مه",
+      "en": "May"
+    },
+    "dari": {
+      "text": "می",
+      "roman": "me"
+    },
+    "iran": {
+      "text": "مه",
+      "roman": "meh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-369",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه ژوئن",
+      "en": "June"
+    },
+    "dari": {
+      "text": "جون",
+      "roman": "jun"
+    },
+    "iran": {
+      "text": "ژوئن",
+      "roman": "zhu'an"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-370",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه ژوئیه",
+      "en": "July"
+    },
+    "dari": {
+      "text": "جولای",
+      "roman": "julaay"
+    },
+    "iran": {
+      "text": "ژوئیه",
+      "roman": "zhu'iyeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-371",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه اوت",
+      "en": "August"
+    },
+    "dari": {
+      "text": "آگست",
+      "roman": "aagest"
+    },
+    "iran": {
+      "text": "اوت",
+      "roman": "ut"
+    },
+    "note": "«آگوست» هم در ایران رو به رواج است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-372",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه سپتامبر",
+      "en": "September"
+    },
+    "dari": {
+      "text": "سپتمبر",
+      "roman": "septambar"
+    },
+    "iran": {
+      "text": "سپتامبر",
+      "roman": "septaambr"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-373",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه اکتبر",
+      "en": "October"
+    },
+    "dari": {
+      "text": "اکتوبر",
+      "roman": "aktobar"
+    },
+    "iran": {
+      "text": "اکتبر",
+      "roman": "oktobr"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-374",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه نوامبر",
+      "en": "November"
+    },
+    "dari": {
+      "text": "نومبر",
+      "roman": "nowambar"
+    },
+    "iran": {
+      "text": "نوامبر",
+      "roman": "novaambr"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-375",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماه دسامبر",
+      "en": "December"
+    },
+    "dari": {
+      "text": "دسمبر",
+      "roman": "desambar"
+    },
+    "iran": {
+      "text": "دسامبر",
+      "roman": "desaambr"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  }
+]

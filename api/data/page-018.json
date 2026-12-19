@@ -1,0 +1,531 @@
+[
+  {
+    "id": "dpd-426",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آرژانتین",
+      "en": "Argentina"
+    },
+    "dari": {
+      "text": "ارجنتاین",
+      "roman": "arjentaayn"
+    },
+    "iran": {
+      "text": "آرژانتین",
+      "roman": "aarzhaantin"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-427",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کلمبیا",
+      "en": "Colombia"
+    },
+    "dari": {
+      "text": "کولمبیا",
+      "roman": "kolambiyaa"
+    },
+    "iran": {
+      "text": "کلمبیا",
+      "roman": "kolombiyaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-428",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شیلی",
+      "en": "Chile"
+    },
+    "dari": {
+      "text": "چیلی",
+      "roman": "chili"
+    },
+    "iran": {
+      "text": "شیلی",
+      "roman": "shili"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-429",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اروگوئه",
+      "en": "Uruguay"
+    },
+    "dari": {
+      "text": "یورگوای",
+      "roman": "yurogwaay"
+    },
+    "iran": {
+      "text": "اروگوئه",
+      "roman": "orugu'eh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-430",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اتیوپی",
+      "en": "Ethiopia"
+    },
+    "dari": {
+      "text": "ایتوپیا",
+      "roman": "itopiyaa"
+    },
+    "iran": {
+      "text": "اتیوپی",
+      "roman": "etiyopi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-431",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "لیبی",
+      "en": "Libya"
+    },
+    "dari": {
+      "text": "لیبیا",
+      "roman": "libiyaa"
+    },
+    "iran": {
+      "text": "لیبی",
+      "roman": "libi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-432",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سومالی",
+      "en": "Somalia"
+    },
+    "dari": {
+      "text": "سومالیا",
+      "roman": "somaaliyaa"
+    },
+    "iran": {
+      "text": "سومالی",
+      "roman": "somaali"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-433",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بوروندی",
+      "en": "Burundi"
+    },
+    "dari": {
+      "text": "بروندی",
+      "roman": "burundi"
+    },
+    "iran": {
+      "text": "بوروندی",
+      "roman": "burundi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-434",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پکن",
+      "en": "Beijing"
+    },
+    "dari": {
+      "text": "بیجینگ",
+      "roman": "bijing"
+    },
+    "iran": {
+      "text": "پکن",
+      "roman": "pekan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-435",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بمبئی",
+      "en": "Mumbai"
+    },
+    "dari": {
+      "text": "ممبی",
+      "roman": "mumbay"
+    },
+    "iran": {
+      "text": "بمبئی",
+      "roman": "bambo'i"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-436",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آنکارا",
+      "en": "Ankara"
+    },
+    "dari": {
+      "text": "انقره",
+      "roman": "anqara"
+    },
+    "iran": {
+      "text": "آنکارا",
+      "roman": "aankaaraa"
+    },
+    "note": "«انقره» شکل عربی‌تبار نام شهر است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-437",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ورشو",
+      "en": "Warsaw"
+    },
+    "dari": {
+      "text": "وارسا",
+      "roman": "waarsaa"
+    },
+    "iran": {
+      "text": "ورشو",
+      "roman": "varshow"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-438",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کریمه",
+      "en": "Crimea"
+    },
+    "dari": {
+      "text": "کریمیا",
+      "roman": "krimiyaa"
+    },
+    "iran": {
+      "text": "کریمه",
+      "roman": "karimeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-439",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "لیوان، گیلاس آب",
+      "en": "drinking glass"
+    },
+    "dari": {
+      "text": "گیلاس",
+      "roman": "gilaas"
+    },
+    "iran": {
+      "text": "لیوان",
+      "roman": "livaan"
+    },
+    "note": "در فارسی ایران «گیلاس» نام میوه است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-440",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "در",
+      "en": "door"
+    },
+    "dari": {
+      "text": "دروازه",
+      "roman": "darwaaza"
+    },
+    "iran": {
+      "text": "در",
+      "roman": "dar"
+    },
+    "note": "در فارسی ایران «دروازه» به در بزرگِ شهر یا دروازهٔ فوتبال گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-441",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "گذاشتن، نهادن",
+      "en": "to put, to place"
+    },
+    "dari": {
+      "text": "ماندن",
+      "roman": "maandan"
+    },
+    "iran": {
+      "text": "گذاشتن",
+      "roman": "gozaashtan"
+    },
+    "note": "در فارسی ایران «ماندن» تنها به معنای باقی‌ماندن است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-442",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "مخصوص پسران، پسرانه",
+      "en": "boyish, for boys"
+    },
+    "dari": {
+      "text": "بچگانه",
+      "roman": "bachagaana"
+    },
+    "iran": {
+      "text": "پسرانه",
+      "roman": "pesaraaneh"
+    },
+    "note": "در فارسی ایران «بچگانه» یعنی کودکانه.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-443",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "کامل، تمام",
+      "en": "complete, whole"
+    },
+    "dari": {
+      "text": "پوره",
+      "roman": "pura"
+    },
+    "iran": {
+      "text": "کامل",
+      "roman": "kaamel"
+    },
+    "note": "در فارسی ایران «پوره» غذای له‌شده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-444",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "زحمت، دردسر",
+      "en": "trouble, inconvenience"
+    },
+    "dari": {
+      "text": "تکلیف",
+      "roman": "taklif"
+    },
+    "iran": {
+      "text": "زحمت",
+      "roman": "zahmat"
+    },
+    "note": "در فارسی ایران «تکلیف» به معنای وظیفه و مشق است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-445",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "گیره، گیرهٔ رومیزی",
+      "en": "vise (clamping tool)"
+    },
+    "dari": {
+      "text": "شکنجه",
+      "roman": "shekanja"
+    },
+    "iran": {
+      "text": "گیره",
+      "roman": "gireh"
+    },
+    "note": "در فارسی ایران «شکنجه» به معنای آزار جسمی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-446",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "شاد، پرشور",
+      "en": "happy, lively"
+    },
+    "dari": {
+      "text": "مست",
+      "roman": "mast"
+    },
+    "iran": {
+      "text": "شاد",
+      "roman": "shaad"
+    },
+    "note": "در فارسی ایران «مست» یعنی کسی که مشروب خورده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-447",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "چتر",
+      "en": "umbrella"
+    },
+    "dari": {
+      "text": "چتری",
+      "roman": "chatri"
+    },
+    "iran": {
+      "text": "چتر",
+      "roman": "chatr"
+    },
+    "note": "در فارسی ایران «چتری» موهای ریخته روی پیشانی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-448",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "زرنگ، حقه‌باز",
+      "en": "cunning, trickster"
+    },
+    "dari": {
+      "text": "چالاک",
+      "roman": "chaalaak"
+    },
+    "iran": {
+      "text": "حقه‌باز",
+      "roman": "hoghheh-baaz"
+    },
+    "note": "در فارسی ایران «چالاک» یعنی چابک.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-449",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "خانواده",
+      "en": "family"
+    },
+    "dari": {
+      "text": "فامیل",
+      "roman": "faamil"
+    },
+    "iran": {
+      "text": "خانواده",
+      "roman": "khaanevaadeh"
+    },
+    "note": "در فارسی ایران «فامیل» به خویشاوندان یا نام خانوادگی گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-450",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "فقیر",
+      "en": "poor"
+    },
+    "dari": {
+      "text": "غریب",
+      "roman": "gharib"
+    },
+    "iran": {
+      "text": "فقیر",
+      "roman": "faghir"
+    },
+    "note": "در فارسی ایران «غریب» یعنی بیگانه و ناآشنا.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  }
+]

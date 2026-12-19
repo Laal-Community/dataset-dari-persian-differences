@@ -1,0 +1,547 @@
+[
+  {
+    "id": "dpd-026",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کمد، گنجه",
+      "en": "cupboard, closet"
+    },
+    "dari": {
+      "text": "الماری",
+      "roman": "almaari"
+    },
+    "iran": {
+      "text": "کمد",
+      "roman": "komod"
+    },
+    "note": "در فارسی ایران «قفسه» و «کابینت» هم به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-027",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "النگو",
+      "en": "bangle"
+    },
+    "dari": {
+      "text": "چوری",
+      "roman": "churi"
+    },
+    "iran": {
+      "text": "النگو",
+      "roman": "alangu"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-028",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بستنی",
+      "en": "ice cream"
+    },
+    "dari": {
+      "text": "شیریخ",
+      "roman": "sheryakh"
+    },
+    "iran": {
+      "text": "بستنی",
+      "roman": "bastani"
+    },
+    "note": "ترکیب «شیر» و «یخ».",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-029",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بطری",
+      "en": "bottle"
+    },
+    "dari": {
+      "text": "بوتل",
+      "roman": "botal"
+    },
+    "iran": {
+      "text": "بطری",
+      "roman": "botri"
+    },
+    "note": "«بوتل» از انگلیسی bottle آمده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-030",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پتو",
+      "en": "blanket"
+    },
+    "dari": {
+      "text": "کمپل",
+      "roman": "kampal"
+    },
+    "iran": {
+      "text": "پتو",
+      "roman": "patu"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-031",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "صندلی",
+      "en": "chair"
+    },
+    "dari": {
+      "text": "چوکی",
+      "roman": "chawki"
+    },
+    "iran": {
+      "text": "صندلی",
+      "roman": "sandali"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-032",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پنجره",
+      "en": "window"
+    },
+    "dari": {
+      "text": "کلکین",
+      "roman": "kelkin"
+    },
+    "iran": {
+      "text": "پنجره",
+      "roman": "panjareh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-033",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "قوری",
+      "en": "teapot"
+    },
+    "dari": {
+      "text": "چاینک",
+      "roman": "chaaynak"
+    },
+    "iran": {
+      "text": "قوری",
+      "roman": "ghuri"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-034",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کتری",
+      "en": "kettle"
+    },
+    "dari": {
+      "text": "چای‌جوش",
+      "roman": "chaay-josh"
+    },
+    "iran": {
+      "text": "کتری",
+      "roman": "ketri"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-035",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "قابلمه، دیگ پخت‌وپز",
+      "en": "cooking pot"
+    },
+    "dari": {
+      "text": "دیگ",
+      "roman": "deg"
+    },
+    "iran": {
+      "text": "قابلمه",
+      "roman": "ghaablameh"
+    },
+    "note": "«دیگ» در ایران هم شناخته است، اما در گفتار روزمره «قابلمه» رایج‌تر است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-036",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "چنگال (غذاخوری)",
+      "en": "fork"
+    },
+    "dari": {
+      "text": "پنجه",
+      "roman": "panja"
+    },
+    "iran": {
+      "text": "چنگال",
+      "roman": "changaal"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-037",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اجاق",
+      "en": "stove, hearth"
+    },
+    "dari": {
+      "text": "دیگدان",
+      "roman": "degdaan"
+    },
+    "iran": {
+      "text": "اجاق",
+      "roman": "ojaagh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-038",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بادبزن دستی",
+      "en": "hand fan"
+    },
+    "dari": {
+      "text": "پکهٔ دستی",
+      "roman": "pakka-ye dasti"
+    },
+    "iran": {
+      "text": "بادبزن",
+      "roman": "baadbezan"
+    },
+    "note": "«پکه» در دری به پنکه هم گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-039",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سینی",
+      "en": "tray"
+    },
+    "dari": {
+      "text": "پتنوس",
+      "roman": "patnus"
+    },
+    "iran": {
+      "text": "سینی",
+      "roman": "sini"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-040",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دیس، ظرف بزرگ غذا",
+      "en": "platter"
+    },
+    "dari": {
+      "text": "غوری",
+      "roman": "ghori"
+    },
+    "iran": {
+      "text": "دیس",
+      "roman": "dis"
+    },
+    "note": "در فارسی ایران «غوری» گاهی شکل دیگری از «قوری» است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-041",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تشک",
+      "en": "mattress"
+    },
+    "dari": {
+      "text": "توشک",
+      "roman": "toshak"
+    },
+    "iran": {
+      "text": "تشک",
+      "roman": "toshk"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-042",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "زیرسیگاری",
+      "en": "ashtray"
+    },
+    "dari": {
+      "text": "خاکستردانی",
+      "roman": "khaakestar-daani"
+    },
+    "iran": {
+      "text": "زیرسیگاری",
+      "roman": "zir-sigaari"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-043",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "عروسک",
+      "en": "doll"
+    },
+    "dari": {
+      "text": "گدی",
+      "roman": "guddi"
+    },
+    "iran": {
+      "text": "عروسک",
+      "roman": "arusak"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-044",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بادبادک",
+      "en": "kite (toy)"
+    },
+    "dari": {
+      "text": "کاغذپران",
+      "roman": "kaaghaz-paraan"
+    },
+    "iran": {
+      "text": "بادبادک",
+      "roman": "baadbaadak"
+    },
+    "note": "«گدی‌پران» هم در دری به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-045",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "چمدان، کیف",
+      "en": "suitcase, bag"
+    },
+    "dari": {
+      "text": "بکس",
+      "roman": "baks"
+    },
+    "iran": {
+      "text": "چمدان",
+      "roman": "chamedaan"
+    },
+    "note": "«بکس» در دری برای کیف هم به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-046",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کیف پول",
+      "en": "wallet"
+    },
+    "dari": {
+      "text": "بکسک پیسه",
+      "roman": "baksak-e paysa"
+    },
+    "iran": {
+      "text": "کیف پول",
+      "roman": "kif-e pul"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-047",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "توری، تور",
+      "en": "mesh, net"
+    },
+    "dari": {
+      "text": "جالی",
+      "roman": "jaali"
+    },
+    "iran": {
+      "text": "توری",
+      "roman": "turi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-048",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گاری، چرخ‌دستی",
+      "en": "handcart"
+    },
+    "dari": {
+      "text": "کراچی",
+      "roman": "karaachi"
+    },
+    "iran": {
+      "text": "گاری",
+      "roman": "gaari"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-049",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بسته، مرسوله",
+      "en": "parcel"
+    },
+    "dari": {
+      "text": "پارسل",
+      "roman": "paarsal"
+    },
+    "iran": {
+      "text": "بسته",
+      "roman": "basteh"
+    },
+    "note": "«پارسل» از انگلیسی parcel آمده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-050",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پارچ",
+      "en": "jug"
+    },
+    "dari": {
+      "text": "جک",
+      "roman": "jag"
+    },
+    "iran": {
+      "text": "پارچ",
+      "roman": "paarch"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  }
+]

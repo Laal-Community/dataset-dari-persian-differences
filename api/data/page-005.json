@@ -1,0 +1,537 @@
+[
+  {
+    "id": "dpd-101",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "چغندر",
+      "en": "beetroot"
+    },
+    "dari": {
+      "text": "لبلبو",
+      "roman": "lablabu"
+    },
+    "iran": {
+      "text": "چغندر",
+      "roman": "choghondar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-102",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تربچه، ترب",
+      "en": "radish"
+    },
+    "dari": {
+      "text": "ملی",
+      "roman": "moli"
+    },
+    "iran": {
+      "text": "ترب",
+      "roman": "torob"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-103",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اسفناج",
+      "en": "spinach"
+    },
+    "dari": {
+      "text": "سبزی",
+      "roman": "sabzi"
+    },
+    "iran": {
+      "text": "اسفناج",
+      "roman": "esfenaaj"
+    },
+    "note": "در فارسی ایران «سبزی» به همهٔ سبزیجات برگی گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-104",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "قارچ",
+      "en": "mushroom"
+    },
+    "dari": {
+      "text": "سماروغ",
+      "roman": "samaarugh"
+    },
+    "iran": {
+      "text": "قارچ",
+      "roman": "ghaarch"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-105",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گل‌کلم",
+      "en": "cauliflower"
+    },
+    "dari": {
+      "text": "گلپی",
+      "roman": "gulpi"
+    },
+    "iran": {
+      "text": "گل‌کلم",
+      "roman": "gol-kalam"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-106",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فلفل",
+      "en": "pepper"
+    },
+    "dari": {
+      "text": "مرچ",
+      "roman": "murch"
+    },
+    "iran": {
+      "text": "فلفل",
+      "roman": "felfel"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-107",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شکر",
+      "en": "sugar"
+    },
+    "dari": {
+      "text": "بوره",
+      "roman": "bura"
+    },
+    "iran": {
+      "text": "شکر",
+      "roman": "shekar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-108",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کره",
+      "en": "butter"
+    },
+    "dari": {
+      "text": "مسکه",
+      "roman": "maska"
+    },
+    "iran": {
+      "text": "کره",
+      "roman": "kareh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-109",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خامه",
+      "en": "cream"
+    },
+    "dari": {
+      "text": "کریم",
+      "roman": "kerim"
+    },
+    "iran": {
+      "text": "خامه",
+      "roman": "khaameh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-110",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سالاد",
+      "en": "salad"
+    },
+    "dari": {
+      "text": "سلاته",
+      "roman": "salaata"
+    },
+    "iran": {
+      "text": "سالاد",
+      "roman": "saalaad"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-111",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "صبحانه",
+      "en": "breakfast"
+    },
+    "dari": {
+      "text": "ناشتا",
+      "roman": "naashtaa"
+    },
+    "iran": {
+      "text": "صبحانه",
+      "roman": "sobhaaneh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-112",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "غذا، خوراک",
+      "en": "food"
+    },
+    "dari": {
+      "text": "خوراک",
+      "roman": "khoraak"
+    },
+    "iran": {
+      "text": "غذا",
+      "roman": "ghazaa"
+    },
+    "note": "«خوراک» در ایران بیشتر رسمی یا ادبی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-113",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آبگوشت",
+      "en": "meat broth, stew"
+    },
+    "dari": {
+      "text": "شوروا",
+      "roman": "shorwaa"
+    },
+    "iran": {
+      "text": "آبگوشت",
+      "roman": "aabgusht"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-114",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "زولبیا",
+      "en": "jalebi (sweet)"
+    },
+    "dari": {
+      "text": "جلیبی",
+      "roman": "jalebi"
+    },
+    "iran": {
+      "text": "زولبیا",
+      "roman": "zulbiyaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-115",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کلوچه، بیسکویت",
+      "en": "cookie, biscuit"
+    },
+    "dari": {
+      "text": "کلچه",
+      "roman": "kulcha"
+    },
+    "iran": {
+      "text": "بیسکویت",
+      "roman": "biskuit"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-116",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ذرت بوداده، پاپ‌کورن",
+      "en": "popcorn"
+    },
+    "dari": {
+      "text": "پله",
+      "roman": "palla"
+    },
+    "iran": {
+      "text": "ذرت بوداده",
+      "roman": "zorrat-e budaadeh"
+    },
+    "note": "در فارسی ایران «پله» به معنای پلکان است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-117",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ترشی",
+      "en": "pickle"
+    },
+    "dari": {
+      "text": "آچار",
+      "roman": "aachaar"
+    },
+    "iran": {
+      "text": "ترشی",
+      "roman": "torshi"
+    },
+    "note": "در فارسی ایران «آچار» ابزار پیچ‌بستن است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-118",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آنغوزه",
+      "en": "asafoetida"
+    },
+    "dari": {
+      "text": "هنگ",
+      "roman": "hing"
+    },
+    "iran": {
+      "text": "آنغوزه",
+      "roman": "aanghuzeh"
+    },
+    "note": "در فارسی ایران «هنگ» واحد نظامی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-119",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بوقلمون",
+      "en": "turkey (bird)"
+    },
+    "dari": {
+      "text": "فیل‌مرغ",
+      "roman": "fil-murgh"
+    },
+    "iran": {
+      "text": "بوقلمون",
+      "roman": "bughalamun"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-120",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "جوجه",
+      "en": "chick"
+    },
+    "dari": {
+      "text": "چوچه",
+      "roman": "chucha"
+    },
+    "iran": {
+      "text": "جوجه",
+      "roman": "jujeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-121",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بلدرچین",
+      "en": "quail"
+    },
+    "dari": {
+      "text": "بودنه",
+      "roman": "bodana"
+    },
+    "iran": {
+      "text": "بلدرچین",
+      "roman": "belderchin"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-122",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گربه",
+      "en": "cat"
+    },
+    "dari": {
+      "text": "پشک",
+      "roman": "peshak"
+    },
+    "iran": {
+      "text": "گربه",
+      "roman": "gorbeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-123",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "میمون",
+      "en": "monkey"
+    },
+    "dari": {
+      "text": "شادی",
+      "roman": "shaadi"
+    },
+    "iran": {
+      "text": "میمون",
+      "roman": "meymun"
+    },
+    "note": "در فارسی ایران «شادی» به معنای خوشحالی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-124",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "قورباغه",
+      "en": "frog"
+    },
+    "dari": {
+      "text": "بقه",
+      "roman": "baqa"
+    },
+    "iran": {
+      "text": "قورباغه",
+      "roman": "ghurbaagheh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-125",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "عنکبوت",
+      "en": "spider"
+    },
+    "dari": {
+      "text": "جولا",
+      "roman": "jolaa"
+    },
+    "iran": {
+      "text": "عنکبوت",
+      "roman": "ankabut"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  }
+]

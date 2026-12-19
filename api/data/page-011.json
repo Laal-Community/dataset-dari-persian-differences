@@ -1,0 +1,531 @@
+[
+  {
+    "id": "dpd-251",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فرماندار",
+      "en": "district governor"
+    },
+    "dari": {
+      "text": "ولسوال",
+      "roman": "woluswaal"
+    },
+    "iran": {
+      "text": "فرماندار",
+      "roman": "farmaandaar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-252",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شهرداری",
+      "en": "municipality"
+    },
+    "dari": {
+      "text": "شاروالی",
+      "roman": "shaarwaali"
+    },
+    "iran": {
+      "text": "شهرداری",
+      "roman": "shahrdaari"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-253",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شهردار",
+      "en": "mayor"
+    },
+    "dari": {
+      "text": "شاروال",
+      "roman": "shaarwaal"
+    },
+    "iran": {
+      "text": "شهردار",
+      "roman": "shahrdaar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-254",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شناسنامه، کارت ملی",
+      "en": "identity document"
+    },
+    "dari": {
+      "text": "تذکره",
+      "roman": "tazkera"
+    },
+    "iran": {
+      "text": "شناسنامه",
+      "roman": "shenaasnaameh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-255",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دادگاه",
+      "en": "court of law"
+    },
+    "dari": {
+      "text": "محکمه",
+      "roman": "mahkama"
+    },
+    "iran": {
+      "text": "دادگاه",
+      "roman": "daadgaah"
+    },
+    "note": "«محکمه» در ایران کهنه به شمار می‌آید.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-256",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دیوان عالی کشور",
+      "en": "supreme court"
+    },
+    "dari": {
+      "text": "سترهٔ محکمه",
+      "roman": "stara mahkama"
+    },
+    "iran": {
+      "text": "دیوان عالی کشور",
+      "roman": "divaan-e aali-ye keshvar"
+    },
+    "note": "«ستره» واژه‌ای پشتو به معنای بزرگ است.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-257",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "حقوق، مزد ماهانه",
+      "en": "salary"
+    },
+    "dari": {
+      "text": "معاش",
+      "roman": "ma'aash"
+    },
+    "iran": {
+      "text": "حقوق",
+      "roman": "hoghugh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-258",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مالیات",
+      "en": "tax"
+    },
+    "dari": {
+      "text": "مالیه",
+      "roman": "maaliya"
+    },
+    "iran": {
+      "text": "مالیات",
+      "roman": "maaliyaat"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-259",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "هزینه‌ها",
+      "en": "expenses"
+    },
+    "dari": {
+      "text": "مصارف",
+      "roman": "masaaref"
+    },
+    "iran": {
+      "text": "هزینه‌ها",
+      "roman": "hazineh-haa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-260",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بدهکار",
+      "en": "debtor"
+    },
+    "dari": {
+      "text": "قرضدار",
+      "roman": "qarzdaar"
+    },
+    "iran": {
+      "text": "بدهکار",
+      "roman": "bedehkaar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-261",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اسکناس",
+      "en": "banknote"
+    },
+    "dari": {
+      "text": "بانک‌نوت",
+      "roman": "baank-not"
+    },
+    "iran": {
+      "text": "اسکناس",
+      "roman": "eskenaas"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-262",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "روپیه",
+      "en": "rupee (Pakistani)"
+    },
+    "dari": {
+      "text": "کلدار",
+      "roman": "kaldaar"
+    },
+    "iran": {
+      "text": "روپیه",
+      "roman": "rupiyeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-263",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مرز",
+      "en": "border"
+    },
+    "dari": {
+      "text": "سرحد",
+      "roman": "sarhad"
+    },
+    "iran": {
+      "text": "مرز",
+      "roman": "marz"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-264",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "منطقه، محدوده",
+      "en": "area, zone"
+    },
+    "dari": {
+      "text": "ساحه",
+      "roman": "saaha"
+    },
+    "iran": {
+      "text": "منطقه",
+      "roman": "mantagheh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-265",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سیاست، خط‌مشی",
+      "en": "policy"
+    },
+    "dari": {
+      "text": "پالیسی",
+      "roman": "paalisi"
+    },
+    "iran": {
+      "text": "سیاست",
+      "roman": "siyaasat"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-266",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اجرا",
+      "en": "implementation"
+    },
+    "dari": {
+      "text": "تطبیق",
+      "roman": "tatbiq"
+    },
+    "iran": {
+      "text": "اجرا",
+      "roman": "ejraa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-267",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پایه‌گذاری",
+      "en": "laying the foundation"
+    },
+    "dari": {
+      "text": "تهداب‌گذاری",
+      "roman": "tahdaab-gozaari"
+    },
+    "iran": {
+      "text": "پایه‌گذاری",
+      "roman": "paayeh-gozaari"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-268",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "قطعنامه",
+      "en": "resolution (formal)"
+    },
+    "dari": {
+      "text": "فیصله‌نامه",
+      "roman": "faysala-naama"
+    },
+    "iran": {
+      "text": "قطعنامه",
+      "roman": "ghat'naameh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-269",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ثبت‌نام",
+      "en": "registration"
+    },
+    "dari": {
+      "text": "راجستر",
+      "roman": "raajestar"
+    },
+    "iran": {
+      "text": "ثبت‌نام",
+      "roman": "sabt-e naam"
+    },
+    "note": "از انگلیسی register.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-270",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تعطیلی",
+      "en": "holiday, day off"
+    },
+    "dari": {
+      "text": "رخصتی",
+      "roman": "rokhsati"
+    },
+    "iran": {
+      "text": "تعطیلی",
+      "roman": "ta'tili"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-271",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سنتی",
+      "en": "traditional"
+    },
+    "dari": {
+      "text": "عنعنوی",
+      "roman": "an'anawi"
+    },
+    "iran": {
+      "text": "سنتی",
+      "roman": "sonnati"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-272",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کمونیست",
+      "en": "communist"
+    },
+    "dari": {
+      "text": "اشتراکی",
+      "roman": "eshteraaki"
+    },
+    "iran": {
+      "text": "کمونیست",
+      "roman": "komunist"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-273",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کنگره",
+      "en": "congress"
+    },
+    "dari": {
+      "text": "کانگرس",
+      "roman": "kaangres"
+    },
+    "iran": {
+      "text": "کنگره",
+      "roman": "kongereh"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-274",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دامداری",
+      "en": "animal husbandry"
+    },
+    "dari": {
+      "text": "مالداری",
+      "roman": "maaldaari"
+    },
+    "iran": {
+      "text": "دامداری",
+      "roman": "daamdaari"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-275",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تبلیغات",
+      "en": "propaganda"
+    },
+    "dari": {
+      "text": "پروپاگند",
+      "roman": "propaagand"
+    },
+    "iran": {
+      "text": "تبلیغات",
+      "roman": "tablighaat"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  }
+]

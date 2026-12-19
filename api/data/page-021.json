@@ -1,0 +1,65 @@
+[
+  {
+    "id": "dpd-501",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "تاکسی",
+      "en": "taxi"
+    },
+    "dari": {
+      "text": "تکسی",
+      "roman": "taksi"
+    },
+    "iran": {
+      "text": "تاکسی",
+      "roman": "taaksi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-502",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "باقالی",
+      "en": "broad bean"
+    },
+    "dari": {
+      "text": "باقلی",
+      "roman": "baaqli"
+    },
+    "iran": {
+      "text": "باقلا",
+      "roman": "baaghaalaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-503",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "افسانه‌ای",
+      "en": "legendary"
+    },
+    "dari": {
+      "text": "افسانوی",
+      "roman": "afsaanawi"
+    },
+    "iran": {
+      "text": "افسانه‌ای",
+      "roman": "afsaaneh-i"
+    },
+    "note": "پسوند «ـوی» در دری رایج‌تر است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  }
+]

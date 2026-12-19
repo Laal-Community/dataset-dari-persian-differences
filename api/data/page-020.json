@@ -1,0 +1,537 @@
+[
+  {
+    "id": "dpd-476",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "همان",
+      "en": "the same, that very"
+    },
+    "dari": {
+      "text": "همو",
+      "roman": "hamu"
+    },
+    "iran": {
+      "text": "همون",
+      "roman": "hamun"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-477",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "اینجا",
+      "en": "here"
+    },
+    "dari": {
+      "text": "ای جه",
+      "roman": "i ja"
+    },
+    "iran": {
+      "text": "اینجا",
+      "roman": "in jaa"
+    },
+    "note": "در دری گفتاری «ن» پایانی «این» می‌افتد.",
+    "status": "sourced",
+    "sources": [
+      "dd",
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-478",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "حالا",
+      "en": "now"
+    },
+    "dari": {
+      "text": "حالی",
+      "roman": "haali"
+    },
+    "iran": {
+      "text": "حالا",
+      "roman": "haalaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-479",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "مثل، مانند",
+      "en": "like, as"
+    },
+    "dari": {
+      "text": "واری",
+      "roman": "waari"
+    },
+    "iran": {
+      "text": "مثل",
+      "roman": "mesl"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-480",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "فردا",
+      "en": "tomorrow"
+    },
+    "dari": {
+      "text": "صباح",
+      "roman": "sabaa"
+    },
+    "iran": {
+      "text": "فردا",
+      "roman": "fardaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-481",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "حنا",
+      "en": "henna"
+    },
+    "dari": {
+      "text": "خینه",
+      "roman": "khina"
+    },
+    "iran": {
+      "text": "حنا",
+      "roman": "hanaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-482",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "همه، همگی",
+      "en": "all, everyone"
+    },
+    "dari": {
+      "text": "کلگی",
+      "roman": "kollagi"
+    },
+    "iran": {
+      "text": "همه",
+      "roman": "hameh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-483",
+    "kind": "pronunciation",
+    "meaning": {
+      "fa": "روز",
+      "en": "day"
+    },
+    "dari": {
+      "text": "روز",
+      "roman": "roz"
+    },
+    "iran": {
+      "text": "روز",
+      "roman": "ruz"
+    },
+    "note": "در دری مصوت کهن «ō» حفظ شده است.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-484",
+    "kind": "pronunciation",
+    "meaning": {
+      "fa": "بخیر",
+      "en": "well, safe (in greetings)"
+    },
+    "dari": {
+      "text": "بخیر",
+      "roman": "bakhayr"
+    },
+    "iran": {
+      "text": "بخیر",
+      "roman": "bekheyr"
+    },
+    "note": "در دری دوگانه‌مصوت «ay» و در ایران «ey» است.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-485",
+    "kind": "pronunciation",
+    "meaning": {
+      "fa": "نخیر",
+      "en": "no (polite)"
+    },
+    "dari": {
+      "text": "نخیر",
+      "roman": "nakhayr"
+    },
+    "iran": {
+      "text": "نخیر",
+      "roman": "nakheyr"
+    },
+    "note": "در دری دوگانه‌مصوت «ay» و در ایران «ey» است.",
+    "status": "sourced",
+    "sources": [
+      "wiki-dari"
+    ]
+  },
+  {
+    "id": "dpd-486",
+    "kind": "pronunciation",
+    "meaning": {
+      "fa": "میوه",
+      "en": "fruit"
+    },
+    "dari": {
+      "text": "میوه",
+      "roman": "mewa"
+    },
+    "iran": {
+      "text": "میوه",
+      "roman": "miveh"
+    },
+    "note": "در دری «و» مانند w و پایانِ «ـه» مانند a تلفظ می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-487",
+    "kind": "pronunciation",
+    "meaning": {
+      "fa": "گاو",
+      "en": "cow"
+    },
+    "dari": {
+      "text": "گاو",
+      "roman": "gaw"
+    },
+    "iran": {
+      "text": "گاو",
+      "roman": "gaav"
+    },
+    "note": "در دری «و» مانند w تلفظ می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-488",
+    "kind": "pronunciation",
+    "meaning": {
+      "fa": "وطن",
+      "en": "homeland"
+    },
+    "dari": {
+      "text": "وطن",
+      "roman": "watan"
+    },
+    "iran": {
+      "text": "وطن",
+      "roman": "vatan"
+    },
+    "note": "در دری «و» مانند w تلفظ می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-489",
+    "kind": "pronunciation",
+    "meaning": {
+      "fa": "خانه",
+      "en": "house"
+    },
+    "dari": {
+      "text": "خانه",
+      "roman": "khaana"
+    },
+    "iran": {
+      "text": "خانه",
+      "roman": "khaaneh"
+    },
+    "note": "پایانِ «ـه» در دری a و در ایران e تلفظ می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-490",
+    "kind": "pronunciation",
+    "meaning": {
+      "fa": "شش",
+      "en": "six"
+    },
+    "dari": {
+      "text": "شش",
+      "roman": "shash"
+    },
+    "iran": {
+      "text": "شش",
+      "roman": "shesh"
+    },
+    "note": "تفاوت مصوت کوتاه.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-491",
+    "kind": "pronunciation",
+    "meaning": {
+      "fa": "نان",
+      "en": "bread"
+    },
+    "dari": {
+      "text": "نان",
+      "roman": "naan"
+    },
+    "iran": {
+      "text": "نان",
+      "roman": "nun"
+    },
+    "note": "در گفتار تهرانی «آن» به «ون» بدل می‌شود؛ در دری نه.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-492",
+    "kind": "pronunciation",
+    "meaning": {
+      "fa": "خیلی",
+      "en": "very"
+    },
+    "dari": {
+      "text": "خیلی",
+      "roman": "khayle"
+    },
+    "iran": {
+      "text": "خیلی",
+      "roman": "kheyli"
+    },
+    "note": "در دری کم‌کاربرد و رسمی است.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-493",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "آمریکا",
+      "en": "America"
+    },
+    "dari": {
+      "text": "امریکا",
+      "roman": "amrikaa"
+    },
+    "iran": {
+      "text": "آمریکا",
+      "roman": "aamrikaa"
+    },
+    "note": "در دری بیشتر بدون «آ» نوشته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-494",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "اروپایی",
+      "en": "European"
+    },
+    "dari": {
+      "text": "اروپائی",
+      "roman": "orupaa'i"
+    },
+    "iran": {
+      "text": "اروپایی",
+      "roman": "orupaayi"
+    },
+    "note": "در دری «ئی» و در ایران «یی» رایج‌تر است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-495",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "قهوه‌ای (رنگ)",
+      "en": "brown (spelling)"
+    },
+    "dari": {
+      "text": "قهوه‌یی",
+      "roman": "qahwa-yi"
+    },
+    "iran": {
+      "text": "قهوه‌ای",
+      "roman": "ghahveh-i"
+    },
+    "note": "پسوند نسبت پس از «ه» در دری «یی» نوشته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-496",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "زندگی",
+      "en": "life"
+    },
+    "dari": {
+      "text": "زنده‌گی",
+      "roman": "zendagi"
+    },
+    "iran": {
+      "text": "زندگی",
+      "roman": "zendegi"
+    },
+    "note": "در دری نوشتن «ـه‌گی» جدا رایج شده است؛ شکل «زندگی» هم به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-497",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "اسب",
+      "en": "horse"
+    },
+    "dari": {
+      "text": "اسپ",
+      "roman": "asp"
+    },
+    "iran": {
+      "text": "اسب",
+      "roman": "asb"
+    },
+    "note": "هر دو املا در هر دو کشور دیده می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-498",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "چسبیدن",
+      "en": "to stick"
+    },
+    "dari": {
+      "text": "چسپیدن",
+      "roman": "chaspidan"
+    },
+    "iran": {
+      "text": "چسبیدن",
+      "roman": "chasbidan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-499",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "نوزده",
+      "en": "nineteen"
+    },
+    "dari": {
+      "text": "نزده",
+      "roman": "nozda"
+    },
+    "iran": {
+      "text": "نوزده",
+      "roman": "nuzdah"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-500",
+    "kind": "spelling",
+    "meaning": {
+      "fa": "جغرافیا",
+      "en": "geography"
+    },
+    "dari": {
+      "text": "جغرافیه",
+      "roman": "joghraafiya"
+    },
+    "iran": {
+      "text": "جغرافیا",
+      "roman": "joghraafiyaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  }
+]

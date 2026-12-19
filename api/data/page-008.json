@@ -1,0 +1,548 @@
+[
+  {
+    "id": "dpd-176",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ویزیت، حق‌الزحمهٔ پزشک",
+      "en": "doctor's fee"
+    },
+    "dari": {
+      "text": "فیس",
+      "roman": "fis"
+    },
+    "iran": {
+      "text": "ویزیت",
+      "roman": "vizit"
+    },
+    "note": "«فیس» از انگلیسی fee آمده است.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-177",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آمبولانس",
+      "en": "ambulance"
+    },
+    "dari": {
+      "text": "امبولانس",
+      "roman": "ambulaans"
+    },
+    "iran": {
+      "text": "آمبولانس",
+      "roman": "aambulaans"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-178",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شلوار",
+      "en": "trousers"
+    },
+    "dari": {
+      "text": "پتلون",
+      "roman": "patlun"
+    },
+    "iran": {
+      "text": "شلوار",
+      "roman": "shalvaar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-179",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کت",
+      "en": "jacket, coat"
+    },
+    "dari": {
+      "text": "کرتی",
+      "roman": "kurti"
+    },
+    "iran": {
+      "text": "کت",
+      "roman": "kot"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-180",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "جلیقه",
+      "en": "vest, waistcoat"
+    },
+    "dari": {
+      "text": "واسکت",
+      "roman": "waaskat"
+    },
+    "iran": {
+      "text": "جلیقه",
+      "roman": "jeliqeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-181",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کراوات",
+      "en": "necktie"
+    },
+    "dari": {
+      "text": "نکتایی",
+      "roman": "nektaayi"
+    },
+    "iran": {
+      "text": "کراوات",
+      "roman": "keraavaat"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran",
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-182",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "صندل",
+      "en": "sandals"
+    },
+    "dari": {
+      "text": "چپلک",
+      "roman": "chaplak"
+    },
+    "iran": {
+      "text": "صندل",
+      "roman": "sandal"
+    },
+    "note": "«چپلی» هم گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-183",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کفش ورزشی",
+      "en": "sneakers"
+    },
+    "dari": {
+      "text": "کرمچ",
+      "roman": "kirmich"
+    },
+    "iran": {
+      "text": "کفش ورزشی",
+      "roman": "kafsh-e varzeshi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-184",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "عمامه",
+      "en": "turban"
+    },
+    "dari": {
+      "text": "لنگی",
+      "roman": "lungi"
+    },
+    "iran": {
+      "text": "عمامه",
+      "roman": "ammaameh"
+    },
+    "note": "«دستار» هم گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-185",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "یقه",
+      "en": "collar"
+    },
+    "dari": {
+      "text": "یخن",
+      "roman": "yakhan"
+    },
+    "iran": {
+      "text": "یقه",
+      "roman": "yagheh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-186",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "رژ لب",
+      "en": "lipstick"
+    },
+    "dari": {
+      "text": "لبسیرین",
+      "roman": "labsirin"
+    },
+    "iran": {
+      "text": "رژ لب",
+      "roman": "rozh-e lab"
+    },
+    "note": "«لب‌چرب» هم گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-187",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گیرهٔ مو",
+      "en": "hair clip"
+    },
+    "dari": {
+      "text": "قیتک",
+      "roman": "qaytak"
+    },
+    "iran": {
+      "text": "گیرهٔ مو",
+      "roman": "gireh-ye mu"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-188",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گیس بافته",
+      "en": "braid (of hair)"
+    },
+    "dari": {
+      "text": "چوتی",
+      "roman": "choti"
+    },
+    "iran": {
+      "text": "گیس",
+      "roman": "gis"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-189",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "روسری",
+      "en": "headscarf"
+    },
+    "dari": {
+      "text": "چادر",
+      "roman": "chaadar"
+    },
+    "iran": {
+      "text": "روسری",
+      "roman": "rusari"
+    },
+    "note": "در فارسی ایران «چادر» پوشش بلند و یک‌تکه است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-190",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "لباس",
+      "en": "clothes"
+    },
+    "dari": {
+      "text": "کالا",
+      "roman": "kaalaa"
+    },
+    "iran": {
+      "text": "لباس",
+      "roman": "lebaas"
+    },
+    "note": "در فارسی ایران «کالا» به معنای جنس و مال تجاری است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-191",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مد",
+      "en": "fashion"
+    },
+    "dari": {
+      "text": "فشن",
+      "roman": "fashan"
+    },
+    "iran": {
+      "text": "مد",
+      "roman": "mod"
+    },
+    "note": "«فیشن» هم نوشته می‌شود؛ وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-192",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اتوبوس",
+      "en": "bus"
+    },
+    "dari": {
+      "text": "بس",
+      "roman": "bas"
+    },
+    "iran": {
+      "text": "اتوبوس",
+      "roman": "otobus"
+    },
+    "note": "«سرویس» هم در دری برای اتوبوس به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-193",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "هواپیما",
+      "en": "airplane"
+    },
+    "dari": {
+      "text": "طیاره",
+      "roman": "tayyaara"
+    },
+    "iran": {
+      "text": "هواپیما",
+      "roman": "havaapeymaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-194",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "موتورسیکلت",
+      "en": "motorcycle"
+    },
+    "dari": {
+      "text": "موترسیکل",
+      "roman": "motarsaykal"
+    },
+    "iran": {
+      "text": "موتورسیکلت",
+      "roman": "motorsiklet"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-195",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کامیون",
+      "en": "truck, lorry"
+    },
+    "dari": {
+      "text": "لاری",
+      "roman": "laari"
+    },
+    "iran": {
+      "text": "کامیون",
+      "roman": "kaamyun"
+    },
+    "note": "وام از انگلیسی lorry در دری و از فرانسوی camion در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-196",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ترمز",
+      "en": "brake"
+    },
+    "dari": {
+      "text": "بریک",
+      "roman": "brek"
+    },
+    "iran": {
+      "text": "ترمز",
+      "roman": "tormoz"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran",
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-197",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فرمان خودرو",
+      "en": "steering wheel"
+    },
+    "dari": {
+      "text": "اشترنگ",
+      "roman": "eshtarang"
+    },
+    "iran": {
+      "text": "فرمان",
+      "roman": "farmaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-198",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "لاستیک",
+      "en": "tyre"
+    },
+    "dari": {
+      "text": "تایر",
+      "roman": "taayr"
+    },
+    "iran": {
+      "text": "لاستیک",
+      "roman": "laastik"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-199",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سوخت، بنزین",
+      "en": "fuel, petrol"
+    },
+    "dari": {
+      "text": "تیل",
+      "roman": "tel"
+    },
+    "iran": {
+      "text": "بنزین",
+      "roman": "benzin"
+    },
+    "note": "در دری «تیل» برای روغن خوراکی هم به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-200",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گواهی‌نامهٔ رانندگی",
+      "en": "driving licence"
+    },
+    "dari": {
+      "text": "لایسنس",
+      "roman": "laysens"
+    },
+    "iran": {
+      "text": "گواهی‌نامهٔ رانندگی",
+      "roman": "govaahinaameh-ye raanandegi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  }
+]

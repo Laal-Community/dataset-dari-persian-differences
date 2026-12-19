@@ -203,10 +203,13 @@
       "text": "دانشگاه",
       "roman": "daneshgah"
     },
-    "note": "«پوهنتون» از پشتو به دری آمده است. این مورد فقط در یک منبع کم‌اعتبار آمده و باید بازبینی شود.",
-    "status": "needs-review",
+    "note": "«پوهنتون» از پشتو به دری آمده و واژهٔ رسمی است؛ «دانشگاه» هم در افغانستان به‌کار می‌رود.",
+    "status": "sourced",
     "sources": [
-      "talkpal"
+      "talkpal",
+      "wiktionary",
+      "plo-afghan-persian-2",
+      "lpo-dari-vs-farsi"
     ]
   },
   {

@@ -1,0 +1,560 @@
+[
+  {
+    "id": "dpd-076",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بلندگو",
+      "en": "loudspeaker"
+    },
+    "dari": {
+      "text": "لاودسپیکر",
+      "roman": "laud-speekar"
+    },
+    "iran": {
+      "text": "بلندگو",
+      "roman": "bolandgu"
+    },
+    "note": "از انگلیسی loudspeaker.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-077",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کابل برق",
+      "en": "cable"
+    },
+    "dari": {
+      "text": "کیبل",
+      "roman": "kebal"
+    },
+    "iran": {
+      "text": "کابل",
+      "roman": "kaabl"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-078",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آسانسور",
+      "en": "elevator, lift"
+    },
+    "dari": {
+      "text": "لفت",
+      "roman": "left"
+    },
+    "iran": {
+      "text": "آسانسور",
+      "roman": "aasaansor"
+    },
+    "note": "«لفت» از انگلیسی lift و «آسانسور» از فرانسوی ascenseur.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-079",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دوش (حمام)",
+      "en": "shower"
+    },
+    "dari": {
+      "text": "شاور",
+      "roman": "shaawar"
+    },
+    "iran": {
+      "text": "دوش",
+      "roman": "dush"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-080",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "توالت، دستشویی",
+      "en": "toilet, bathroom"
+    },
+    "dari": {
+      "text": "تشناب",
+      "roman": "tashnaab"
+    },
+    "iran": {
+      "text": "توالت",
+      "roman": "tuaalet"
+    },
+    "note": "در ایران «دستشویی» هم رایج است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-081",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فاضلاب، جوی آب کثیف",
+      "en": "drain, gutter"
+    },
+    "dari": {
+      "text": "بدرفت",
+      "roman": "badraft"
+    },
+    "iran": {
+      "text": "فاضلاب",
+      "roman": "faazelaab"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-082",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مهر، تمبر اداری",
+      "en": "stamp, seal"
+    },
+    "dari": {
+      "text": "تاپه",
+      "roman": "taapa"
+    },
+    "iran": {
+      "text": "مهر",
+      "roman": "mohr"
+    },
+    "note": "«تاپه» از پشتو آمده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-083",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "چرتکه",
+      "en": "abacus"
+    },
+    "dari": {
+      "text": "چوت",
+      "roman": "chut"
+    },
+    "iran": {
+      "text": "چرتکه",
+      "roman": "chortkeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-084",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سیب‌زمینی",
+      "en": "potato"
+    },
+    "dari": {
+      "text": "کچالو",
+      "roman": "kachaalu"
+    },
+    "iran": {
+      "text": "سیب‌زمینی",
+      "roman": "sib-zamini"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-085",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گوجه‌فرنگی",
+      "en": "tomato"
+    },
+    "dari": {
+      "text": "بادنجان رومی",
+      "roman": "baadenjaan-e rumi"
+    },
+    "iran": {
+      "text": "گوجه‌فرنگی",
+      "roman": "gowjeh-farangi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-086",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "هویج",
+      "en": "carrot"
+    },
+    "dari": {
+      "text": "زردک",
+      "roman": "zardak"
+    },
+    "iran": {
+      "text": "هویج",
+      "roman": "havij"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-087",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خیار",
+      "en": "cucumber"
+    },
+    "dari": {
+      "text": "بادرنگ",
+      "roman": "baadrang"
+    },
+    "iran": {
+      "text": "خیار",
+      "roman": "khiyaar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-088",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "هندوانه",
+      "en": "watermelon"
+    },
+    "dari": {
+      "text": "تربوز",
+      "roman": "tarbuz"
+    },
+    "iran": {
+      "text": "هندوانه",
+      "roman": "hendevaaneh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-089",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "خربزه",
+      "en": "melon"
+    },
+    "dari": {
+      "text": "خربوزه",
+      "roman": "kharbuza"
+    },
+    "iran": {
+      "text": "خربزه",
+      "roman": "kharbozeh"
+    },
+    "note": "املای دری با «و» است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-090",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گلابی",
+      "en": "pear"
+    },
+    "dari": {
+      "text": "ناک",
+      "roman": "naak"
+    },
+    "iran": {
+      "text": "گلابی",
+      "roman": "golaabi"
+    },
+    "note": "در دری «گلابی» به رنگ صورتی گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-091",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "موز",
+      "en": "banana"
+    },
+    "dari": {
+      "text": "کیله",
+      "roman": "kela"
+    },
+    "iran": {
+      "text": "موز",
+      "roman": "mowz"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-092",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "هلو",
+      "en": "peach"
+    },
+    "dari": {
+      "text": "شفتالو",
+      "roman": "shaftaalu"
+    },
+    "iran": {
+      "text": "هلو",
+      "roman": "holu"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-093",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پرتقال",
+      "en": "orange (fruit)"
+    },
+    "dari": {
+      "text": "مالته",
+      "roman": "maalta"
+    },
+    "iran": {
+      "text": "پرتقال",
+      "roman": "porteghaal"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-094",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "نارنگی",
+      "en": "tangerine"
+    },
+    "dari": {
+      "text": "سنگتره",
+      "roman": "sangtara"
+    },
+    "iran": {
+      "text": "نارنگی",
+      "roman": "naarengi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-095",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "انبه",
+      "en": "mango"
+    },
+    "dari": {
+      "text": "آم",
+      "roman": "aam"
+    },
+    "iran": {
+      "text": "انبه",
+      "roman": "anbeh"
+    },
+    "note": "«انبه» در دری هم به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-096",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "نارگیل",
+      "en": "coconut"
+    },
+    "dari": {
+      "text": "ناریل",
+      "roman": "naaryal"
+    },
+    "iran": {
+      "text": "نارگیل",
+      "roman": "naargil"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-097",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گردو",
+      "en": "walnut"
+    },
+    "dari": {
+      "text": "چارمغز",
+      "roman": "chaarmaghz"
+    },
+    "iran": {
+      "text": "گردو",
+      "roman": "gerdu"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-098",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ذرت",
+      "en": "maize, corn"
+    },
+    "dari": {
+      "text": "جواری",
+      "roman": "jawaari"
+    },
+    "iran": {
+      "text": "ذرت",
+      "roman": "zorrat"
+    },
+    "note": "در ایران «بلال» برای ذرتِ کبابی به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-099",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "عدس",
+      "en": "lentil"
+    },
+    "dari": {
+      "text": "دال",
+      "roman": "daal"
+    },
+    "iran": {
+      "text": "عدس",
+      "roman": "adas"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-100",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "لوبیاسبز",
+      "en": "green beans"
+    },
+    "dari": {
+      "text": "فاصلیا",
+      "roman": "faasulyaa"
+    },
+    "iran": {
+      "text": "لوبیاسبز",
+      "roman": "lubiyaa-sabz"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  }
+]

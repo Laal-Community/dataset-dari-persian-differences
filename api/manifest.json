@@ -2,15 +2,95 @@
   "id": "dari-persian-differences",
   "title": "تفاوت‌های دری و فارسی ایران",
   "description": "یک API عمومی و رایگان از واژه‌ها، کاربردها و تلفظ‌هایی که در دریِ افغانستان و فارسیِ ایران فرق دارند، همراه با منبع هر مورد",
-  "updatedAt": "2026-12-11",
-  "sourceNote": "Small seed dataset (v0.1) of lexical, semantic, pronunciation and colloquial differences between Afghan Dari and Iranian Persian. Entries come from the sources listed in \"sources\"; only word pairs and pronunciations were taken, notes are original. Romanizations follow the source and are not a standard. Needs native-speaker review; one entry is marked needs-review.",
-  "count": 25,
+  "updatedAt": "2026-12-19",
+  "sourceNote": "Dataset (v0.2) of lexical, semantic, pronunciation, spelling, usage and colloquial differences between Afghan Dari and Iranian Persian. Every entry cites at least one source listed in \"sources\"; only word pairs, meanings and pronunciations were taken, notes are original. v0.2 adds entries from Wiktionary (Dari-labelled Persian entries, the fa-regional template and the Dari/Iranian terminology appendix), the Persian Wikipedia list of Afghan/Iranian word differences, the Wikipedia Solar Hijri month table, Learn Persian Online and Persian Language Online. Romanizations are approximate and not a standard. Needs native-speaker review.",
+  "count": 503,
   "recordsKey": "entries",
   "pageSize": 25,
   "pages": [
     {
       "url": "./api/data/page-001.json",
       "count": 25
+    },
+    {
+      "url": "./api/data/page-002.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-003.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-004.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-005.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-006.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-007.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-008.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-009.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-010.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-011.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-012.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-013.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-014.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-015.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-016.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-017.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-018.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-019.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-020.json",
+      "count": 25
+    },
+    {
+      "url": "./api/data/page-021.json",
+      "count": 3
     }
   ]
 }

@@ -1,0 +1,544 @@
+[
+  {
+    "id": "dpd-276",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ارتش",
+      "en": "army"
+    },
+    "dari": {
+      "text": "اردو",
+      "roman": "urdu"
+    },
+    "iran": {
+      "text": "ارتش",
+      "roman": "artesh"
+    },
+    "note": "در فارسی ایران «اردو» به معنای اردوگاه و گردش گروهی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-277",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فرمانده",
+      "en": "commander"
+    },
+    "dari": {
+      "text": "قومندان",
+      "roman": "qumandaan"
+    },
+    "iran": {
+      "text": "فرمانده",
+      "roman": "farmaandeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-278",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "جبهه",
+      "en": "front line"
+    },
+    "dari": {
+      "text": "محاذ",
+      "roman": "mahaaz"
+    },
+    "iran": {
+      "text": "جبهه",
+      "roman": "jebheh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-279",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تیپ (نظامی)",
+      "en": "brigade"
+    },
+    "dari": {
+      "text": "لوا",
+      "roman": "lewaa"
+    },
+    "iran": {
+      "text": "تیپ",
+      "roman": "tip"
+    },
+    "note": "از برابرهای رسمی نظامی در افغانستان.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-280",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گردان",
+      "en": "battalion"
+    },
+    "dari": {
+      "text": "کندک",
+      "roman": "kandak"
+    },
+    "iran": {
+      "text": "گردان",
+      "roman": "gordaan"
+    },
+    "note": "واژه‌ای پشتو در اصطلاحات نظامی افغانستان.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-281",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "لشکر",
+      "en": "division (military)"
+    },
+    "dari": {
+      "text": "فرقه",
+      "roman": "ferqa"
+    },
+    "iran": {
+      "text": "لشکر",
+      "roman": "lashkar"
+    },
+    "note": "در اصطلاحات نظامی افغانستان.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-282",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سپاه",
+      "en": "army corps"
+    },
+    "dari": {
+      "text": "قول‌اردو",
+      "roman": "qul-urdu"
+    },
+    "iran": {
+      "text": "سپاه",
+      "roman": "sepaah"
+    },
+    "note": "در اصطلاحات نظامی افغانستان.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-283",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سرگرد",
+      "en": "major (rank)"
+    },
+    "dari": {
+      "text": "جگرن",
+      "roman": "jagran"
+    },
+    "iran": {
+      "text": "سرگرد",
+      "roman": "sargord"
+    },
+    "note": "درجهٔ نظامی با نام پشتو.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-284",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سرهنگ",
+      "en": "colonel"
+    },
+    "dari": {
+      "text": "دگروال",
+      "roman": "dagarwaal"
+    },
+    "iran": {
+      "text": "سرهنگ",
+      "roman": "sarhang"
+    },
+    "note": "درجهٔ نظامی با نام پشتو.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-285",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سرتیپ",
+      "en": "brigadier general"
+    },
+    "dari": {
+      "text": "برید جنرال",
+      "roman": "brid jenraal"
+    },
+    "iran": {
+      "text": "سرتیپ",
+      "roman": "sartip"
+    },
+    "note": "درجهٔ نظامی با نام پشتو و انگلیسی.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-286",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "درجه‌دار",
+      "en": "non-commissioned officer"
+    },
+    "dari": {
+      "text": "ضابط",
+      "roman": "zaabet"
+    },
+    "iran": {
+      "text": "درجه‌دار",
+      "roman": "darajeh-daar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-287",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شلیک کردن",
+      "en": "to fire (a gun)"
+    },
+    "dari": {
+      "text": "فیر کردن",
+      "roman": "fayr kardan"
+    },
+    "iran": {
+      "text": "شلیک کردن",
+      "roman": "shelik kardan"
+    },
+    "note": "از انگلیسی fire.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-288",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تپانچه",
+      "en": "handgun"
+    },
+    "dari": {
+      "text": "تفنگچه",
+      "roman": "tufangcha"
+    },
+    "iran": {
+      "text": "تپانچه",
+      "roman": "tapaancheh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-289",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "موشک",
+      "en": "missile, rocket"
+    },
+    "dari": {
+      "text": "راکت",
+      "roman": "raaket"
+    },
+    "iran": {
+      "text": "موشک",
+      "roman": "mushak"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-290",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مین (جنگی)",
+      "en": "landmine"
+    },
+    "dari": {
+      "text": "ماین",
+      "roman": "maayn"
+    },
+    "iran": {
+      "text": "مین",
+      "roman": "min"
+    },
+    "note": "وام از انگلیسی mine.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-291",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بمب",
+      "en": "bomb"
+    },
+    "dari": {
+      "text": "بم",
+      "roman": "bam"
+    },
+    "iran": {
+      "text": "بمب",
+      "roman": "bomb"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-292",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "باز کردن",
+      "en": "to open"
+    },
+    "dari": {
+      "text": "واز کردن",
+      "roman": "waaz kardan"
+    },
+    "iran": {
+      "text": "باز کردن",
+      "roman": "baaz kardan"
+    },
+    "note": "«واز» شکل کهن «باز» است و در دری ترجیح دارد.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-293",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بستن",
+      "en": "to close"
+    },
+    "dari": {
+      "text": "بند کردن",
+      "roman": "band kardan"
+    },
+    "iran": {
+      "text": "بستن",
+      "roman": "bastan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-294",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بسته",
+      "en": "closed"
+    },
+    "dari": {
+      "text": "بند",
+      "roman": "band"
+    },
+    "iran": {
+      "text": "بسته",
+      "roman": "basteh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-295",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "نگاه کردن",
+      "en": "to look (at)"
+    },
+    "dari": {
+      "text": "سیل کردن",
+      "roman": "sayl kardan"
+    },
+    "iran": {
+      "text": "نگاه کردن",
+      "roman": "negaah kardan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-296",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دوست داشتن",
+      "en": "to like"
+    },
+    "dari": {
+      "text": "خوش داشتن",
+      "roman": "khosh daashtan"
+    },
+    "iran": {
+      "text": "دوست داشتن",
+      "roman": "dust daashtan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-297",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بلد بودن",
+      "en": "to know how to"
+    },
+    "dari": {
+      "text": "یاد داشتن",
+      "roman": "yaad daashtan"
+    },
+    "iran": {
+      "text": "بلد بودن",
+      "roman": "balad budan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-298",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تمام کردن",
+      "en": "to finish (something)"
+    },
+    "dari": {
+      "text": "خلاص کردن",
+      "roman": "khalaas kardan"
+    },
+    "iran": {
+      "text": "تمام کردن",
+      "roman": "tamaam kardan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-299",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تمام شدن",
+      "en": "to be finished, run out"
+    },
+    "dari": {
+      "text": "خلاص شدن",
+      "roman": "khalaas shodan"
+    },
+    "iran": {
+      "text": "تمام شدن",
+      "roman": "tamaam shodan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-300",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "تمیز کردن",
+      "en": "to clean"
+    },
+    "dari": {
+      "text": "پاک کردن",
+      "roman": "paak kardan"
+    },
+    "iran": {
+      "text": "تمیز کردن",
+      "roman": "tamiz kardan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  }
+]

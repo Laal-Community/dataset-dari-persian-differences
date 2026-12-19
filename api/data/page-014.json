@@ -1,0 +1,531 @@
+[
+  {
+    "id": "dpd-326",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گیج",
+      "en": "confused, dazed"
+    },
+    "dari": {
+      "text": "گنگس",
+      "roman": "gangas"
+    },
+    "iran": {
+      "text": "گیج",
+      "roman": "gij"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-327",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پنهان",
+      "en": "hidden"
+    },
+    "dari": {
+      "text": "پت",
+      "roman": "put"
+    },
+    "iran": {
+      "text": "پنهان",
+      "roman": "penhaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-328",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "لخت",
+      "en": "naked"
+    },
+    "dari": {
+      "text": "لچ",
+      "roman": "luch"
+    },
+    "iran": {
+      "text": "لخت",
+      "roman": "lokht"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-329",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سالم، خوب",
+      "en": "well, fine (health)"
+    },
+    "dari": {
+      "text": "جور",
+      "roman": "jor"
+    },
+    "iran": {
+      "text": "خوب",
+      "roman": "khub"
+    },
+    "note": "«جور استی؟» یعنی «خوبی؟».",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-330",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "جالب",
+      "en": "interesting"
+    },
+    "dari": {
+      "text": "دلچسپ",
+      "roman": "delchasp"
+    },
+    "iran": {
+      "text": "جالب",
+      "roman": "jaaleb"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-331",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مسئولیت",
+      "en": "responsibility"
+    },
+    "dari": {
+      "text": "ذمه‌داری",
+      "roman": "zemmadaari"
+    },
+    "iran": {
+      "text": "مسئولیت",
+      "roman": "mas'uliyat"
+    },
+    "note": "در ایران این واژه ادبی و کم‌کاربرد است.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-332",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اشتباه",
+      "en": "mistake, wrong"
+    },
+    "dari": {
+      "text": "غلط",
+      "roman": "ghalat"
+    },
+    "iran": {
+      "text": "اشتباه",
+      "roman": "eshtebaah"
+    },
+    "note": "«غلط» در ایران هم هست، اما «اشتباه» رایج‌تر است.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-333",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "نوع، جور",
+      "en": "kind, sort"
+    },
+    "dari": {
+      "text": "قسم",
+      "roman": "qesm"
+    },
+    "iran": {
+      "text": "جور",
+      "roman": "jur"
+    },
+    "note": "«جور» به این معنا در گفتار افغانستان کم به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-334",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شوخی",
+      "en": "joke"
+    },
+    "dari": {
+      "text": "مذاق",
+      "roman": "mazaaq"
+    },
+    "iran": {
+      "text": "شوخی",
+      "roman": "shukhi"
+    },
+    "note": "در فارسی ایران «مذاق» به معنای ذائقه است.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-335",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گردش، قدم زدن",
+      "en": "stroll, outing"
+    },
+    "dari": {
+      "text": "چکر",
+      "roman": "chakar"
+    },
+    "iran": {
+      "text": "گردش",
+      "roman": "gardesh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-336",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پیک‌نیک، تفریح بیرون",
+      "en": "picnic, outing"
+    },
+    "dari": {
+      "text": "میله",
+      "roman": "mela"
+    },
+    "iran": {
+      "text": "پیک‌نیک",
+      "roman": "piknik"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-337",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آب‌تنی، شنا",
+      "en": "swimming"
+    },
+    "dari": {
+      "text": "آب‌بازی",
+      "roman": "aab-baazi"
+    },
+    "iran": {
+      "text": "شنا",
+      "roman": "shenaa"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-338",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "جفت",
+      "en": "pair"
+    },
+    "dari": {
+      "text": "جوره",
+      "roman": "jora"
+    },
+    "iran": {
+      "text": "جفت",
+      "roman": "joft"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-339",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "چارچوب، قاب",
+      "en": "frame"
+    },
+    "dari": {
+      "text": "چوکات",
+      "roman": "chawkaat"
+    },
+    "iran": {
+      "text": "چارچوب",
+      "roman": "chaarchub"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-340",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سقف، بام",
+      "en": "roof, ceiling"
+    },
+    "dari": {
+      "text": "چت",
+      "roman": "chat"
+    },
+    "iran": {
+      "text": "سقف",
+      "roman": "saghf"
+    },
+    "note": "در فارسی ایران «چت» به گفت‌وگوی اینترنتی گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-341",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بعداً",
+      "en": "later"
+    },
+    "dari": {
+      "text": "پسان",
+      "roman": "pasaan"
+    },
+    "iran": {
+      "text": "بعداً",
+      "roman": "ba'dan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-342",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ظهر",
+      "en": "noon"
+    },
+    "dari": {
+      "text": "چاشت",
+      "roman": "chaasht"
+    },
+    "iran": {
+      "text": "ظهر",
+      "roman": "zohr"
+    },
+    "note": "در ایران «چاشت» کهنه و کم‌کاربرد است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-343",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بعدازظهر",
+      "en": "afternoon"
+    },
+    "dari": {
+      "text": "پس از چاشت",
+      "roman": "pas az chaasht"
+    },
+    "iran": {
+      "text": "بعد از ظهر",
+      "roman": "ba'd az zohr"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-344",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پارسال",
+      "en": "last year"
+    },
+    "dari": {
+      "text": "پار",
+      "roman": "paar"
+    },
+    "iran": {
+      "text": "پارسال",
+      "roman": "paarsaal"
+    },
+    "note": "«پار» در ایران گویشی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-345",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دریا",
+      "en": "sea"
+    },
+    "dari": {
+      "text": "بحر",
+      "roman": "bahr"
+    },
+    "iran": {
+      "text": "دریا",
+      "roman": "daryaa"
+    },
+    "note": "«بحر» در ایران کهنه است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-346",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دریایی",
+      "en": "naval, maritime"
+    },
+    "dari": {
+      "text": "بحری",
+      "roman": "bahri"
+    },
+    "iran": {
+      "text": "دریایی",
+      "roman": "daryaayi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-347",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "توریست، گردشگر",
+      "en": "tourist"
+    },
+    "dari": {
+      "text": "سیاح",
+      "roman": "sayyaah"
+    },
+    "iran": {
+      "text": "گردشگر",
+      "roman": "gardeshgar"
+    },
+    "note": "«سیاح» در ایران کهنه است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-348",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مسیحی",
+      "en": "Christian"
+    },
+    "dari": {
+      "text": "عیسوی",
+      "roman": "isawi"
+    },
+    "iran": {
+      "text": "مسیحی",
+      "roman": "masihi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-349",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "عروسی",
+      "en": "wedding"
+    },
+    "dari": {
+      "text": "طوی",
+      "roman": "toy"
+    },
+    "iran": {
+      "text": "عروسی",
+      "roman": "arusi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-350",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مجلس ختم، ترحیم",
+      "en": "memorial gathering for the dead"
+    },
+    "dari": {
+      "text": "فاتحه",
+      "roman": "faateha"
+    },
+    "iran": {
+      "text": "مجلس ختم",
+      "roman": "majles-e khatm"
+    },
+    "note": "در ایران «فاتحه» نام سوره و دعا برای مرده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  }
+]

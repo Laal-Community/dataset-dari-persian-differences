@@ -1,0 +1,533 @@
+[
+  {
+    "id": "dpd-051",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کوره",
+      "en": "oven, furnace"
+    },
+    "dari": {
+      "text": "داش",
+      "roman": "daash"
+    },
+    "iran": {
+      "text": "کوره",
+      "roman": "kureh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-052",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "حیاط",
+      "en": "courtyard"
+    },
+    "dari": {
+      "text": "حویلی",
+      "roman": "hawili"
+    },
+    "iran": {
+      "text": "حیاط",
+      "roman": "hayaat"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-053",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "راهرو",
+      "en": "corridor"
+    },
+    "dari": {
+      "text": "دهلیز",
+      "roman": "dahliz"
+    },
+    "iran": {
+      "text": "راهرو",
+      "roman": "raahro"
+    },
+    "note": "«دهلیز» در ایران واژه‌ای ادبی است.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-054",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "قلک",
+      "en": "piggy bank"
+    },
+    "dari": {
+      "text": "دخلک",
+      "roman": "dakhlak"
+    },
+    "iran": {
+      "text": "قلک",
+      "roman": "ghollak"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-055",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "لامپ، حباب برق",
+      "en": "light bulb"
+    },
+    "dari": {
+      "text": "گروپ",
+      "roman": "gurop"
+    },
+    "iran": {
+      "text": "لامپ",
+      "roman": "laamp"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-056",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سوت",
+      "en": "whistle"
+    },
+    "dari": {
+      "text": "اشپولاق",
+      "roman": "eshpulaaq"
+    },
+    "iran": {
+      "text": "سوت",
+      "roman": "sut"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-057",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "نرده",
+      "en": "railing"
+    },
+    "dari": {
+      "text": "کتاره",
+      "roman": "kataara"
+    },
+    "iran": {
+      "text": "نرده",
+      "roman": "nardeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-058",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "نخ",
+      "en": "thread"
+    },
+    "dari": {
+      "text": "تار",
+      "roman": "taar"
+    },
+    "iran": {
+      "text": "نخ",
+      "roman": "nakh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-059",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "چرخ گوشت",
+      "en": "meat grinder"
+    },
+    "dari": {
+      "text": "ماشین گوشت",
+      "roman": "maashin-e gosht"
+    },
+    "iran": {
+      "text": "چرخ گوشت",
+      "roman": "charkh-e gusht"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-060",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "چرخ خیاطی",
+      "en": "sewing machine"
+    },
+    "dari": {
+      "text": "ماشین خیاطی",
+      "roman": "maashin-e khayaati"
+    },
+    "iran": {
+      "text": "چرخ خیاطی",
+      "roman": "charkh-e khayyaati"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-061",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ماشین تحریر",
+      "en": "typewriter"
+    },
+    "dari": {
+      "text": "ماشین تایپ",
+      "roman": "maashin-e taayp"
+    },
+    "iran": {
+      "text": "ماشین تحریر",
+      "roman": "maashin-e tahrir"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-062",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گاوصندوق",
+      "en": "safe (strongbox)"
+    },
+    "dari": {
+      "text": "سیف",
+      "roman": "sef"
+    },
+    "iran": {
+      "text": "گاوصندوق",
+      "roman": "gaav-sanduq"
+    },
+    "note": "«سیف» از انگلیسی safe آمده است.",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-063",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پاک‌کن",
+      "en": "eraser"
+    },
+    "dari": {
+      "text": "پنسل‌پاک",
+      "roman": "pensel-paak"
+    },
+    "iran": {
+      "text": "پاک‌کن",
+      "roman": "paak-kon"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-064",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "مداد",
+      "en": "pencil"
+    },
+    "dari": {
+      "text": "پنسل",
+      "roman": "pensel"
+    },
+    "iran": {
+      "text": "مداد",
+      "roman": "medaad"
+    },
+    "note": "«پنسل» از انگلیسی pencil آمده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-065",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دفترچه",
+      "en": "notebook"
+    },
+    "dari": {
+      "text": "کتابچه",
+      "roman": "kitaabcha"
+    },
+    "iran": {
+      "text": "دفترچه",
+      "roman": "daftarcheh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-066",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پیچ‌گوشتی",
+      "en": "screwdriver"
+    },
+    "dari": {
+      "text": "پیچکش",
+      "roman": "pechkash"
+    },
+    "iran": {
+      "text": "پیچ‌گوشتی",
+      "roman": "pich-gushti"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-067",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "انبردست",
+      "en": "pliers"
+    },
+    "dari": {
+      "text": "انبرپلاس",
+      "roman": "ambur-plaas"
+    },
+    "iran": {
+      "text": "انبردست",
+      "roman": "anbordast"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-068",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شارژر",
+      "en": "charger"
+    },
+    "dari": {
+      "text": "چارجر",
+      "roman": "chaarjar"
+    },
+    "iran": {
+      "text": "شارژر",
+      "roman": "shaarzher"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-069",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فندک",
+      "en": "lighter"
+    },
+    "dari": {
+      "text": "لایتر",
+      "roman": "laayter"
+    },
+    "iran": {
+      "text": "فندک",
+      "roman": "fandak"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-070",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "بشکه",
+      "en": "barrel"
+    },
+    "dari": {
+      "text": "بیرل",
+      "roman": "beral"
+    },
+    "iran": {
+      "text": "بشکه",
+      "roman": "boshkeh"
+    },
+    "note": "«بیرل» از انگلیسی barrel آمده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-071",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کبریت",
+      "en": "match (matchstick)"
+    },
+    "dari": {
+      "text": "گوگرد",
+      "roman": "gogerd"
+    },
+    "iran": {
+      "text": "کبریت",
+      "roman": "kebrit"
+    },
+    "note": "در فارسی ایران «گوگرد» نام عنصر است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-072",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ضبط صوت، نوار",
+      "en": "tape, tape recorder"
+    },
+    "dari": {
+      "text": "تیپ",
+      "roman": "tayp"
+    },
+    "iran": {
+      "text": "ضبط صوت",
+      "roman": "zabt-e sowt"
+    },
+    "note": "در فارسی ایران «تیپ» به ظاهر و سرووضع یا واحد نظامی گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-073",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دوربین عکاسی",
+      "en": "camera"
+    },
+    "dari": {
+      "text": "کمره",
+      "roman": "kamara"
+    },
+    "iran": {
+      "text": "دوربین",
+      "roman": "durbin"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-074",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "کامپیوتر، رایانه",
+      "en": "computer"
+    },
+    "dari": {
+      "text": "کمپیوتر",
+      "roman": "kampyutar"
+    },
+    "iran": {
+      "text": "کامپیوتر",
+      "roman": "kaampyuter"
+    },
+    "note": "وام از انگلیسی؛ تلفظ و املا در دو کشور فرق دارد.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-075",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "میکروفون",
+      "en": "microphone"
+    },
+    "dari": {
+      "text": "مایک",
+      "roman": "maayk"
+    },
+    "iran": {
+      "text": "میکروفون",
+      "roman": "mikrofon"
+    },
+    "note": "«مایک» کوتاه‌شدهٔ انگلیسی mic است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  }
+]

@@ -1,0 +1,535 @@
+[
+  {
+    "id": "dpd-226",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دوره، کلاس آموزشی",
+      "en": "course"
+    },
+    "dari": {
+      "text": "کورس",
+      "roman": "kurs"
+    },
+    "iran": {
+      "text": "دوره",
+      "roman": "dowreh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-227",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فرهنگ لغت",
+      "en": "dictionary"
+    },
+    "dari": {
+      "text": "دکشنری",
+      "roman": "dikshanari"
+    },
+    "iran": {
+      "text": "فرهنگ لغت",
+      "roman": "farhang-e loghat"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-228",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شیمی",
+      "en": "chemistry"
+    },
+    "dari": {
+      "text": "کیمیا",
+      "roman": "kimiyaa"
+    },
+    "iran": {
+      "text": "شیمی",
+      "roman": "shimi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-229",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "زیست‌شناسی",
+      "en": "biology"
+    },
+    "dari": {
+      "text": "بیولوژی",
+      "roman": "biyaloji"
+    },
+    "iran": {
+      "text": "زیست‌شناسی",
+      "roman": "zist-shenaasi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-230",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سال تحصیلی",
+      "en": "school year"
+    },
+    "dari": {
+      "text": "سال تعلیمی",
+      "roman": "saal-e ta'limi"
+    },
+    "iran": {
+      "text": "سال تحصیلی",
+      "roman": "saal-e tahsili"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-231",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ضمه",
+      "en": "damma (vowel sign)"
+    },
+    "dari": {
+      "text": "پیش",
+      "roman": "pesh"
+    },
+    "iran": {
+      "text": "ضمه",
+      "roman": "zammeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-232",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ویرگول",
+      "en": "comma"
+    },
+    "dari": {
+      "text": "کامه",
+      "roman": "kaama"
+    },
+    "iran": {
+      "text": "ویرگول",
+      "roman": "virgul"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-233",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "ممیز",
+      "en": "decimal point"
+    },
+    "dari": {
+      "text": "اعشاریه",
+      "roman": "a'shaariya"
+    },
+    "iran": {
+      "text": "ممیز",
+      "roman": "momayyez"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-234",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آمار",
+      "en": "statistics"
+    },
+    "dari": {
+      "text": "احصائیه",
+      "roman": "ehsaa'iya"
+    },
+    "iran": {
+      "text": "آمار",
+      "roman": "aamaar"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-235",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "درصد",
+      "en": "percent"
+    },
+    "dari": {
+      "text": "فیصد",
+      "roman": "fisad"
+    },
+    "iran": {
+      "text": "درصد",
+      "roman": "darsad"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-236",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "دوجین",
+      "en": "dozen"
+    },
+    "dari": {
+      "text": "درجن",
+      "roman": "darjan"
+    },
+    "iran": {
+      "text": "دوجین",
+      "roman": "dujin"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-237",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "صد هزار",
+      "en": "one hundred thousand (lakh)"
+    },
+    "dari": {
+      "text": "لک",
+      "roman": "lak"
+    },
+    "iran": {
+      "text": "صد هزار",
+      "roman": "sad hezaar"
+    },
+    "note": "بیشتر برای پول به‌کار می‌رود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-238",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "گرم (یکای وزن)",
+      "en": "gram"
+    },
+    "dari": {
+      "text": "گرام",
+      "roman": "graam"
+    },
+    "iran": {
+      "text": "گرم",
+      "roman": "geram"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-239",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "جرم (فیزیک)",
+      "en": "mass (physics)"
+    },
+    "dari": {
+      "text": "کتله",
+      "roman": "kotla"
+    },
+    "iran": {
+      "text": "جرم",
+      "roman": "jerm"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-240",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اتم",
+      "en": "atom"
+    },
+    "dari": {
+      "text": "اتوم",
+      "roman": "atom"
+    },
+    "iran": {
+      "text": "اتم",
+      "roman": "atom"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-241",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اکسیژن",
+      "en": "oxygen"
+    },
+    "dari": {
+      "text": "آکسیجن",
+      "roman": "aaksijan"
+    },
+    "iran": {
+      "text": "اکسیژن",
+      "roman": "oksizhen"
+    },
+    "note": "وام از انگلیسی در دری و از فرانسوی در فارسی ایران.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-242",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اسید",
+      "en": "acid"
+    },
+    "dari": {
+      "text": "تیزاب",
+      "roman": "tezaab"
+    },
+    "iran": {
+      "text": "اسید",
+      "roman": "asid"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-243",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "سدیم",
+      "en": "sodium"
+    },
+    "dari": {
+      "text": "سودیم",
+      "roman": "sodiyam"
+    },
+    "iran": {
+      "text": "سدیم",
+      "roman": "sodiyom"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-244",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "اتمسفر، جو",
+      "en": "atmosphere"
+    },
+    "dari": {
+      "text": "اتموسفیر",
+      "roman": "atmosfir"
+    },
+    "iran": {
+      "text": "اتمسفر",
+      "roman": "atmosfer"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-245",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آرشیو، بایگانی",
+      "en": "archive"
+    },
+    "dari": {
+      "text": "آرشیف",
+      "roman": "aarshif"
+    },
+    "iran": {
+      "text": "آرشیو",
+      "roman": "aarshiv"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-246",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "پرونده",
+      "en": "file, dossier"
+    },
+    "dari": {
+      "text": "دوسیه",
+      "roman": "dosiya"
+    },
+    "iran": {
+      "text": "پرونده",
+      "roman": "parvandeh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-247",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "آلبوم",
+      "en": "album"
+    },
+    "dari": {
+      "text": "البم",
+      "roman": "albam"
+    },
+    "iran": {
+      "text": "آلبوم",
+      "roman": "aalbum"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-248",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "فیلم",
+      "en": "film"
+    },
+    "dari": {
+      "text": "فلم",
+      "roman": "felm"
+    },
+    "iran": {
+      "text": "فیلم",
+      "roman": "film"
+    },
+    "note": "«فیلم» در افغانستان هم رو به رواج است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary-appendix",
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-249",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "استان",
+      "en": "province"
+    },
+    "dari": {
+      "text": "ولایت",
+      "roman": "welaayat"
+    },
+    "iran": {
+      "text": "استان",
+      "roman": "ostaan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-250",
+    "kind": "lexical",
+    "meaning": {
+      "fa": "شهرستان",
+      "en": "district"
+    },
+    "dari": {
+      "text": "ولسوالی",
+      "roman": "woluswaali"
+    },
+    "iran": {
+      "text": "شهرستان",
+      "roman": "shahrestaan"
+    },
+    "note": "از راه پشتو وارد دری شده است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  }
+]

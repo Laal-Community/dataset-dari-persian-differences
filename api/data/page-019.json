@@ -1,0 +1,534 @@
+[
+  {
+    "id": "dpd-451",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "ثروتمند",
+      "en": "rich"
+    },
+    "dari": {
+      "text": "امیر",
+      "roman": "amir"
+    },
+    "iran": {
+      "text": "پولدار",
+      "roman": "puldaar"
+    },
+    "note": "در فارسی ایران «امیر» بیشتر به معنای فرمانروا و نام است.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-452",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "خشم، عصبانیت",
+      "en": "anger"
+    },
+    "dari": {
+      "text": "غصه",
+      "roman": "ghussa"
+    },
+    "iran": {
+      "text": "عصبانیت",
+      "roman": "asabaaniyat"
+    },
+    "note": "در فارسی ایران «غصه» به معنای اندوه است.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-453",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "فقط",
+      "en": "only, merely"
+    },
+    "dari": {
+      "text": "خالی",
+      "roman": "khaali"
+    },
+    "iran": {
+      "text": "فقط",
+      "roman": "faghat"
+    },
+    "note": "در فارسی ایران «خالی» به معنای تهی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-454",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "قابله",
+      "en": "midwife"
+    },
+    "dari": {
+      "text": "دایه",
+      "roman": "daaya"
+    },
+    "iran": {
+      "text": "ماما",
+      "roman": "maamaa"
+    },
+    "note": "در دری «ماما» به معنای دایی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary-appendix"
+    ]
+  },
+  {
+    "id": "dpd-455",
+    "kind": "semantic",
+    "meaning": {
+      "fa": "دانستن",
+      "en": "to know"
+    },
+    "dari": {
+      "text": "فهمیدن",
+      "roman": "fahmidan"
+    },
+    "iran": {
+      "text": "دانستن",
+      "roman": "daanestan"
+    },
+    "note": "در فارسی ایران «فهمیدن» بیشتر به معنای درک کردن است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-456",
+    "kind": "usage",
+    "meaning": {
+      "fa": "بسیار",
+      "en": "very"
+    },
+    "dari": {
+      "text": "بسیار",
+      "roman": "besyaar"
+    },
+    "iran": {
+      "text": "خیلی",
+      "roman": "kheyli"
+    },
+    "note": "«خیلی» در گفتار افغانستان کم به‌کار می‌رود و رسمی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-457",
+    "kind": "usage",
+    "meaning": {
+      "fa": "نام",
+      "en": "name"
+    },
+    "dari": {
+      "text": "نام",
+      "roman": "naam"
+    },
+    "iran": {
+      "text": "اسم",
+      "roman": "esm"
+    },
+    "note": "در دری «نام» رایج‌تر از «اسم» است.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-458",
+    "kind": "usage",
+    "meaning": {
+      "fa": "اما، ولی",
+      "en": "but"
+    },
+    "dari": {
+      "text": "مگر",
+      "roman": "magar"
+    },
+    "iran": {
+      "text": "اما، ولی",
+      "roman": "ammaa, vali"
+    },
+    "note": "در فارسی ایران «مگر» بیشتر در پرسش یا به معنای «جز» می‌آید.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-459",
+    "kind": "usage",
+    "meaning": {
+      "fa": "ولی",
+      "en": "but, however"
+    },
+    "dari": {
+      "text": "لیکن",
+      "roman": "leken"
+    },
+    "iran": {
+      "text": "ولی",
+      "roman": "vali"
+    },
+    "note": "«لیکن» در ایران کم‌کاربرد و ادبی است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-460",
+    "kind": "usage",
+    "meaning": {
+      "fa": "خوابیدن",
+      "en": "to sleep"
+    },
+    "dari": {
+      "text": "خواب کردن",
+      "roman": "khaab kardan"
+    },
+    "iran": {
+      "text": "خوابیدن",
+      "roman": "khaabidan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-461",
+    "kind": "usage",
+    "meaning": {
+      "fa": "خبر دادن",
+      "en": "to inform, let someone know"
+    },
+    "dari": {
+      "text": "خبر کردن",
+      "roman": "khabar kardan"
+    },
+    "iran": {
+      "text": "خبر دادن",
+      "roman": "khabar daadan"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-462",
+    "kind": "usage",
+    "meaning": {
+      "fa": "نشانهٔ مفعول غیرمستقیم",
+      "en": "indirect object marker (\"I told him\")"
+    },
+    "dari": {
+      "text": "او را گفتم",
+      "roman": "u ra goftam"
+    },
+    "iran": {
+      "text": "به او گفتم",
+      "roman": "be u goftam"
+    },
+    "note": "در دری «را» برای مفعول غیرمستقیم هم به‌کار می‌رود؛ در ایران این کاربرد ادبی و کهنه است.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  },
+  {
+    "id": "dpd-463",
+    "kind": "usage",
+    "meaning": {
+      "fa": "استمراری حال (دارم می‌خورم)",
+      "en": "present progressive (\"I am eating\")"
+    },
+    "dari": {
+      "text": "می‌خورم",
+      "roman": "mekhorom"
+    },
+    "iran": {
+      "text": "دارم می‌خورم",
+      "roman": "daaram mikhoram"
+    },
+    "note": "در دری گفتاری ساخت «داشتن + فعل» به‌کار نمی‌رود.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi",
+      "dd"
+    ]
+  },
+  {
+    "id": "dpd-464",
+    "kind": "usage",
+    "meaning": {
+      "fa": "خطاب مؤدبانه به مرد ناآشنا",
+      "en": "polite address for a man (sir)"
+    },
+    "dari": {
+      "text": "جناب",
+      "roman": "janaab"
+    },
+    "iran": {
+      "text": "آقا",
+      "roman": "aaghaa"
+    },
+    "note": "«جناب» در ایران رسمی و کهنه به نظر می‌رسد.",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-465",
+    "kind": "usage",
+    "meaning": {
+      "fa": "دفع چشم‌زخم",
+      "en": "warding off the evil eye"
+    },
+    "dari": {
+      "text": "نظر نشه",
+      "roman": "nazar nasha"
+    },
+    "iran": {
+      "text": "چشم بد دور",
+      "roman": "cheshm-e bad dur"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-466",
+    "kind": "usage",
+    "meaning": {
+      "fa": "پاسخ به تشکر",
+      "en": "\"it's nothing\" (reply to thanks)"
+    },
+    "dari": {
+      "text": "قابلش نیست",
+      "roman": "qaabelesh nest"
+    },
+    "iran": {
+      "text": "قابلی نداره",
+      "roman": "ghaabeli nadaareh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-467",
+    "kind": "usage",
+    "meaning": {
+      "fa": "خسته نباشی",
+      "en": "greeting to someone working (\"don't be tired\")"
+    },
+    "dari": {
+      "text": "مانده نباشی",
+      "roman": "maanda nabaashi"
+    },
+    "iran": {
+      "text": "خسته نباشی",
+      "roman": "khasteh nabaashi"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-468",
+    "kind": "usage",
+    "meaning": {
+      "fa": "اشکالی ندارد",
+      "en": "it's alright, no worries"
+    },
+    "dari": {
+      "text": "خیر است",
+      "roman": "khayr ast"
+    },
+    "iran": {
+      "text": "اشکالی نداره",
+      "roman": "eshkaali nadaareh"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "plo-afghan-persian-2"
+    ]
+  },
+  {
+    "id": "dpd-469",
+    "kind": "usage",
+    "meaning": {
+      "fa": "مواظب باش",
+      "en": "be careful"
+    },
+    "dari": {
+      "text": "هوش کن",
+      "roman": "hush ko"
+    },
+    "iran": {
+      "text": "مواظب باش",
+      "roman": "movaazeb baash"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "fawiki-afghan-iran"
+    ]
+  },
+  {
+    "id": "dpd-470",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "است (گفتاری)",
+      "en": "is (spoken copula)"
+    },
+    "dari": {
+      "text": "اس",
+      "roman": "as"
+    },
+    "iran": {
+      "text": "ـه",
+      "roman": "-e"
+    },
+    "note": "در گفتار تهران «است» به «ـه» کوتاه می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-471",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "هستم",
+      "en": "I am"
+    },
+    "dari": {
+      "text": "هستم",
+      "roman": "hastom"
+    },
+    "iran": {
+      "text": "هستم",
+      "roman": "hastam"
+    },
+    "note": "پایانهٔ اول‌شخص مفرد در دری گفتاری «ـُم» است.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-472",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "خوردم",
+      "en": "I ate"
+    },
+    "dari": {
+      "text": "خوردم",
+      "roman": "khordom"
+    },
+    "iran": {
+      "text": "خوردم",
+      "roman": "khordam"
+    },
+    "note": "پایانهٔ اول‌شخص مفرد در دری گفتاری «ـُم» است.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-473",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "می‌فهمم",
+      "en": "I understand"
+    },
+    "dari": {
+      "text": "می‌فهمم",
+      "roman": "mefahmom"
+    },
+    "iran": {
+      "text": "می‌فهمم",
+      "roman": "mifahmam"
+    },
+    "note": "پیشوند «می» در دری «مِی» (me) تلفظ می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-474",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "نشانهٔ مفعولی «را» (گفتاری)",
+      "en": "object marker rā (spoken)"
+    },
+    "dari": {
+      "text": "خانه ره",
+      "roman": "khaana-ra"
+    },
+    "iran": {
+      "text": "خونه رو",
+      "roman": "khune-ro"
+    },
+    "note": "در دری پس از صامت «ـه» و در ایران «ـو» هم گفته می‌شود.",
+    "status": "sourced",
+    "sources": [
+      "wiktionary",
+      "lpo-dari-vs-farsi"
+    ]
+  },
+  {
+    "id": "dpd-475",
+    "kind": "colloquial",
+    "meaning": {
+      "fa": "مرا",
+      "en": "me (object)"
+    },
+    "dari": {
+      "text": "مره",
+      "roman": "mara"
+    },
+    "iran": {
+      "text": "منو",
+      "roman": "mano"
+    },
+    "note": "",
+    "status": "sourced",
+    "sources": [
+      "wiktionary"
+    ]
+  }
+]
