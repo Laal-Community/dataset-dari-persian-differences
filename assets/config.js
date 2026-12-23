@@ -36,3 +36,35 @@ window.DATASET_CONFIG = {
     sources: { label: "منابع", visible: true }
   }
 };
+
+/* Page text in Pashto and English; Dari is the text above. Used by the language switch. */
+window.DATASET_CONFIG.i18n = {
+  "ps": {
+    "title": "د دري او د ایران د فارسۍ توپیرونه",
+    "description": "د هغو کلمو، کارونو او تلفظونو عام او وړیا API چې د افغانستان په دري او د ایران په فارسۍ کې توپیر لري، د هر مورد د سرچینې سره.",
+    "fields": {
+      "id": "پېژند",
+      "kind": "ډول",
+      "meaning": "مانا",
+      "dari": "دري",
+      "iran": "د ایران فارسي",
+      "note": "یادونه",
+      "status": "حالت",
+      "sources": "سرچینې"
+    }
+  },
+  "en": {
+    "title": "Dari and Iranian Persian Differences",
+    "description": "A free public API of words, usages and pronunciations that differ between Afghan Dari and Iranian Persian, with a source for every entry.",
+    "fields": {
+      "id": "ID",
+      "kind": "Kind",
+      "meaning": "Meaning",
+      "dari": "Dari",
+      "iran": "Iranian Persian",
+      "note": "Note",
+      "status": "Status",
+      "sources": "Sources"
+    }
+  }
+};
